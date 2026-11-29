@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 718,
+    "date": "2026-11-28",
+    "title": "2026-11-28-股癌-EP718-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6b0a9f38fd8978000160f691",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "本集討論 AI 投資回檔中的信用風險與訂單變化。主持人轉述中國雲端業者與算力大戶下修部分需求預估，以及 NAND 現貨走弱、DRAM 簽約轉趨保守的線索。他把融資成本與信用違約交換利差視為警訊，重點是壓力是否蔓延到募資、交付、信用額度及基金贖回。節目也討論衛星族群的相對強勢與籌碼集中風險，以及舊獲利預測如何讓硬體估值看似便宜。主持人分享保留流動性、觀察反彈能否守住季線、核對庫藏股執行率及降低單一題材曝險的做法。公司人事、政策與訂單動向均按節目當時的轉述或情境呈現。"
+  },
+  "entities": [
+    {
+      "name": "NVIDIA",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以 NVIDIA 領導層相關的節目敘事討論短期反彈與籌碼變化，並將反彈和 AI 融資風險分開觀察。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "字節跳動",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人把字節跳動列為中國的算力大戶，轉述部分業者調整 AI 需求預估的線索。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "NAND 與 DRAM",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人分別引用 NAND 現貨走弱與中國客戶對 DRAM 簽約轉趨保守的觀察，並推演中國內需放慢後的庫存外溢。",
+      "stance": "mixed",
+      "confidence": 0.99
+    },
+    {
+      "name": "美國與中國雲端服務業者",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "節目指出主持人當時未看到美系大型業者明顯調單，但中國需求有鬆動線索，替代訂單是否出現仍受資金成本影響。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "SoftBank Group",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人以貸款對資產價值比率（LTV）說明，若資產估值收縮或融資轉緊，可能出現為維持比率而出售資產的壓力。",
+      "stance": "mixed",
+      "confidence": 0.96
+    },
+    {
+      "name": "衛星與太空運算供應鏈",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人觀察部分衛星股較快收復跌幅，並提醒估值與槓桿籌碼偏高時，太空資料中心的需求推估仍須經過技術及商業驗證。",
+      "stance": "mixed",
+      "confidence": 0.99
+    },
+    {
+      "name": "台達電",
+      "ticker": "2308",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人仍看好電力產業方向，但以台達電說明肯定產業展望與觀察個股價格走勢可以同時成立。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "CPO 設備",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "問答中，主持人提到市場傳聞增多，對部分共同封裝光學設備的短期展望持保留態度。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "Cboe 波動率指數",
+      "ticker": "VIX",
+      "market": "US",
+      "entity_type": "index",
+      "mention_context": "主持人將 VIX 回落視為市場可能回穩的訊號，並提到仍需同步觀察資金成本。",
+      "stance": "neutral",
+      "confidence": 0.97
+    },
+    {
+      "name": "美國公債",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "other",
+      "mention_context": "主持人將美國公債列為股市報酬不確定、信用壓力可能擴大時會考慮的資產。",
+      "stance": "mixed",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "信用壓力與風險傳導",
+      "summary": "主持人將債券融資成本與 CDS 利差視為警訊，並列舉優質專案募資困難、客戶延遲或取消交付、銀行撤回額度及基金限制贖回等升級跡象。"
+    },
+    {
+      "topic": "中國算力訂單與記憶體供需",
+      "summary": "節目討論政策變動與融資成本可能壓抑中國需求。主持人推演，美系客戶能否補足訂單取決於資金條件，而中國記憶體出貨能否影響海外價格則受准入與驗證限制。"
+    },
+    {
+      "topic": "衛星股、估值與籌碼集中",
+      "summary": "主持人把衛星股較快反彈與替代題材需求連結起來，並指出當部署時程尚遠、成長預期抬升且同向槓桿增加時，族群仍可能隨大盤急跌。"
+    },
+    {
+      "topic": "硬體估值與公司回購訊號",
+      "summary": "主持人指出，低本益比可能沿用過去的 AI 成長預估。他將訂單補量與獲利修正視為估值關鍵，並把庫藏股實際執行率列為研究條件。"
+    },
+    {
+      "topic": "反彈、流動性與分散",
+      "summary": "節目把季線附近的價格表現與 VIX、信用條件一併觀察。主持人談到保留現金、降低槓桿及搭配低 AI 曝險與少量高波動題材的個人安排。"
+    },
+    {
+      "topic": "交易方法與外資再平衡",
+      "summary": "問答指出，單次結果難以衡量方法能否長期有效。主持人也把臺股權重上升引發的全球配置再平衡列為解讀外資賣超的可能因素。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人認為，信用違約交換利差上升值得追蹤，並以融資額度變動、專案募資與訂單履行判斷壓力是否擴大。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人轉述中國算力客戶下修部分需求預估，並以 NAND 現貨報價與 DRAM 合約態度作為早期線索。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為若海外客戶補單不足，之前以較高 AI 成長估計推算的硬體盈餘與估值倍數可能下修。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人觀察部分衛星股反彈較快，同時認為估值及槓桿進場可能加大回檔幅度。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "可把信用利差、發債或貸款條件與可核對的專案融資和交付紀錄放在一起，檢驗資金壓力是否傳到實體訂單。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "可用區域訂單、現貨與合約價差、庫存流向及客戶驗證進度，區分需求轉弱和供應轉往其他市場的影響。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "評估硬體股低本益比時，可按客戶補單程度重算盈餘，並用回購執行量與自由現金流交叉檢查資本配置。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-11-29T06:46:16Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}

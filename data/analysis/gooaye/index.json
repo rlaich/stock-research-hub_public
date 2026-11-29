@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "analysis_count": 55,
+  "analysis_count": 56,
   "episodes": [
+    {
+      "episode": 718,
+      "date": "2026-11-28",
+      "title": "2026-11-28-股癌-EP718-逐字稿",
+      "path": "data/analysis/gooaye/EP718.json",
+      "relevance": "high",
+      "source_scope": "full_transcript",
+      "review_status": "unreviewed",
+      "generated_at": "2026-11-29T06:46:16Z"
+    },
     {
       "episode": 717,
       "date": "2026-11-25",
