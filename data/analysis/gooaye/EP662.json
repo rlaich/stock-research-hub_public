@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 662,
+    "date": "2026-05-16",
+    "title": "2026-05-16-股癌-EP662-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bc0c4fd89780001f97339",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "本集比較 2026 年 5 月台股回檔與美股資安、軟體股的相對強勢。主持人認為，既有 AI 供應鏈換代時的研發成本可能暫時壓低毛利，而投信若提高台積電持股，部分中小型股可能面臨資金移轉。被動元件段落區分銀價推升的電阻報價與電容、電感可能出現的供給緊張，並將停止接單、交期與擴產速度列為驗證重點。節目也討論新型電源櫃的功率元件需求，以及 AI 工具如何影響軟體產品與獨立遊戲開發。調價幅度、時點與資金流向均按節目當時的轉述或推測呈現。"
+  },
+  "entities": [
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以基金持股上限放寬為背景，推測部分投信完成公開說明書變更後，可能增加台積電配置。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "CrowdStrike",
+      "ticker": "CRWD",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人觀察其股價接近前高，並用資安股相對強勢檢視市場先前對競爭壓力的悲觀看法。",
+      "stance": "positive",
+      "confidence": 0.99
+    },
+    {
+      "name": "Microsoft",
+      "ticker": "MSFT",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人回顧 Microsoft 財報後市場對其他資安公司的競爭疑慮，並對照後續股價表現。",
+      "stance": "neutral",
+      "confidence": 0.97
+    },
+    {
+      "name": "Figma",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為當期財報數字與成交反應值得留意，並引述公司將 AI 視為有利因素的說法。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "村田製作所",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人提到部分舊產品逐步退出的消息，並轉述業內對特定品項可能調價的資訊。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "Panasonic",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人轉述六月初可能調價的預期，並區分正式通知後的合約調價與逐筆報價的情境。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "羅姆（ROHM）",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人將羅姆是否調整報價視為觀察功率元件漲價是否擴大的線索。",
+      "stance": "neutral",
+      "confidence": 0.97
+    },
+    {
+      "name": "被動元件",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "節目比較電阻、電容與電感的報價動因，並以交期、控貨與停止接單討論缺口是否擴大。",
+      "stance": "positive",
+      "confidence": 0.99
+    },
+    {
+      "name": "功率半導體與離散元件",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人把新型電源櫃的零件用量與需求連結，並以部分美系廠商的報價動向作為觀察線索。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "肖楠資本",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人介紹以自有資金長期支持臺灣獨立遊戲團隊的做法，並說明資本方在盡職調查後提供資源與保留創作自主的考量。",
+      "stance": "positive",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "台股回檔與投信配置",
+      "summary": "主持人說明不同持有目的與成本位置會影響回檔時的反應。他也推測，投信在完成文件調整後可能增配台積電，使投信持股占比較高的中小型股面臨資金移轉。"
+    },
+    {
+      "topic": "AI 供應鏈換代與毛利",
+      "summary": "主持人認為新一代產品的研發、開發與學習曲線可能造成短期毛利壓力，並以回檔後各族群收復跌幅的快慢觀察資金偏好。"
+    },
+    {
+      "topic": "資安相對強勢與軟體分化",
+      "summary": "主持人以 CrowdStrike 與 Figma 說明資安創高和軟體股財報反應可能提供不同訊號，並區分跌深反彈與領先族群的持續表現。"
+    },
+    {
+      "topic": "被動元件漲價與產能時間差",
+      "summary": "主持人將電阻漲價部分歸因於銀成本，並認為電容、電感可能面臨供給不足。節目以正式調價、交期拉長及廠商暫停接單作為不同階段的線索。"
+    },
+    {
+      "topic": "電源櫃需求與成熟製程分化",
+      "summary": "主持人區分消費端補庫存與供電架構升級帶來的功率元件需求，並留意離散元件用量及不同地區廠商的報價動向。"
+    },
+    {
+      "topic": "獨立遊戲投資與 AI 開發效率",
+      "summary": "主持人用臺灣獨立遊戲投資說明創作週期、團隊自主與資本支持的取捨。問答也指出開發效率提升後，產品設計、差異化與交付能力仍須驗證。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人推測，基金完成公開說明書調整後，台積電配置增加可能影響原本由投信重倉的部分中小型股。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人以資安股接近或創高和跌深軟體股的反彈作比較，認為當時的軟體行情呈現明顯分化。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為銀成本可能解釋部分電阻報價變化，並將廠商控貨或停止接單視為比早期漲價傳聞更明確的供給訊號。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為新型電源櫃有機會提高部分離散元件需求，也留意主要廠商是否跟進調價。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "可按料號交叉核對原料成本、合約與現貨報價、接單限制及新增產能投產時點，再辨識成本轉嫁與供給不足各自的影響。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "要檢驗配置變動是否造成中小型股賣壓，可比對基金文件生效日、實際持股權重、申贖與同族群成交廣度。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "可用功率元件在各電源櫃平台的認證、單櫃用量及實際出貨，區分架構變更的需求與一次性補庫存。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-11-30T06:55:02Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
