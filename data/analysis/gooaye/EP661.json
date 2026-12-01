@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 661,
+    "date": "2026-05-13",
+    "title": "2026-05-13-股癌-EP661-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bc098fd89780001f966ed",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "本集以 2026 年 5 月台股回檔為背景，討論被動元件供需、成熟製程拉貨與資金輪動。主持人以 47 µF 和 22 µF 的 MLCC 說明，高規格需求增加可能排擠標準品產能，使不同供應商透過不同料號受惠。鋁電容則聚焦產品組合改善、漲價與產能承接的時間差。主持人區分成本轉嫁與終端需求帶動的漲價，認為部分消費電子拉貨較像提前補庫存。問答以散熱設計傳聞說明多方交叉核對的重要性，以及技術研發與當代量產安排可能不同步。個別訂單、規格、調價及產能安排均依節目當時的轉述或研判呈現。"
+  },
+  "entities": [
+    {
+      "name": "村田製作所",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人將村田列為高規格 MLCC 供應商，並以其資源轉向高規格產品推演標準料的產能排擠。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "Samsung",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "節目以 Samsung 與村田為例，討論高容量 MLCC 的供應。逐字稿僅以 Samsung 指稱，未列明法人。",
+      "stance": "neutral",
+      "confidence": 0.93
+    },
+    {
+      "name": "國巨",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以國巨的 22 µF 規格作例，討論臺系廠商可能因國際大廠調整排產而受惠。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "Nichicon",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人以日本鋁電容廠的市場表現討論產品組合變化，指出消費產品疲弱時，較高價值的品項仍可能改善獲利。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "日本貴彌功（Nippon Chemi-Con）",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人推測它可能承接部分 Panasonic 固態電容需求，同時指出承接速度取決於可用產能。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "Panasonic",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人轉述 Panasonic 可能退出部分 OS-CON 固態電容業務的消息，並討論供應轉移及報價變化。",
+      "stance": "neutral",
+      "confidence": 0.96
+    },
+    {
+      "name": "世界先進",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以新加坡新廠的產能預訂說法為例，說明部分成熟製程的拉貨可能有實際需求支撐。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "漢唐",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以第一季毛利優於市場原先預期、股價反應有限為例，討論基本面與估值的落差。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "NVIDIA",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人區分新技術研發與各世代量產安排，用來說明散熱或封裝設計延後採用的可能性。",
+      "stance": "neutral",
+      "confidence": 0.98
+    },
+    {
+      "name": "高通",
+      "ticker": "QCOM",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為市場對股價上漲的解讀多元，個人較傾向 AI 基礎建設或客製化 ASIC 敘事。",
+      "stance": "mixed",
+      "confidence": 0.98
+    }
+  ],
+  "topics": [
+    {
+      "topic": "高規格 MLCC 與標準料產能排擠",
+      "summary": "主持人把高容量 MLCC 視為較緊的規格，推演主要廠商優先供應高規格時，其他標準料可能出現供貨缺口或漲價。"
+    },
+    {
+      "topic": "鋁電容營收與產品組合",
+      "summary": "節目以日系鋁電容廠觀察營收偏弱但獲利可能改善的情境，亦提到固態電容供應移轉及臺系電容廠股價跟進。"
+    },
+    {
+      "topic": "成熟製程補庫存與終端需求分化",
+      "summary": "主持人認為部分筆電與消費電子提前拉貨可能為避開零件漲價。蘋果相關產品、平價筆電與 Android 市場的需求狀況仍有差異。"
+    },
+    {
+      "topic": "成本轉嫁與需求帶動的報價",
+      "summary": "節目將原料成本增加與終端需求超過供給分開討論，並指出具上游材料供應能力的廠商可能有較大毛利調整空間。"
+    },
+    {
+      "topic": "散熱設計傳聞與量產時點",
+      "summary": "問答以散熱方案為例說明，應交叉核對多方資訊，並區分當代量產採用與未來產品路線。"
+    },
+    {
+      "topic": "市場廣度與跨市場輪動",
+      "summary": "主持人觀察部分強勢族群縮減、追價意願降低，以及臺灣被動元件、記憶體和光通訊的走勢可能與海外同業有時間差。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人認為 AI 平台換代可能提高被動元件用量，並轉述部分廠端提前預訂產能的情況。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人以日系鋁電容廠為例，指出較高價值品項占比上升時，即使營收成長有限，獲利仍可能改善。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為消費端的部分拉貨來自零件調價前的補庫存，節目當時觀察到的終端回升仍有分化。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人觀察部分強勢股不再容易出現追價買盤，並把強勢族群縮小視為回檔風險的早期線索。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "可按規格、認證與交期交叉核對高階及標準料產能，再以實際成交價及產品組合檢驗排擠是否轉成毛利改善。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "可將客戶預測、出貨、通路庫存與終端銷售放在同一時段比較，辨識成熟製程拉貨來自提前備貨或終端消耗。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "研究散熱設計變動時，可將開發驗證、當代量產及下一代採用分別追蹤，並用不同環節的交付與認證資料查核。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-01T06:47:42Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
