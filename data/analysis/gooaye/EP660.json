@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 660,
+    "date": "2026-05-09",
+    "title": "2026-05-09-股癌-EP660-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bc06bfd89780001f95b10",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "本集討論 2026 年 5 月臺股高檔輪動。主持人轉述 NVIDIA 散熱介面材料可能調整的消息，觀察相關供應商與平台股的價格反應不同。成熟製程與消費電子走強方面，他推測成本上升及關稅不確定性可能推動提前拉貨，終端復甦仍待驗證。節目並討論券商授信額度與利率、處置措施與跌停時的流動性，以及 CPU 配置變化與被動元件需求能否跟上股價。問答補充，現金配置應考量生活支出和承受波動的能力。材料、停復線及訂單消息均依節目當時的轉述或推測呈現。"
+  },
+  "entities": [
+    {
+      "name": "NVIDIA",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人轉述部分散熱介面材料可能改用其他方案，以及 CoWoS 曾停線後復線的說法。他觀察供應商股價的反應較平台股劇烈。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "Cloudflare",
+      "ticker": "NET",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人用財報後的跌勢說明高位階股票可能對展望訊號較敏感，並表示他對當期展望的解讀與部分市場解讀不同。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "世界先進",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人提到部分新廠產能已有客戶預訂及稼動率表現，認為成熟製程內部仍需逐公司核對需求。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "聯電",
+      "ticker": "2303",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人把聯電與世界先進及 GlobalFoundries 並列，觀察成熟製程族群股價轉強是否領先產業訊號。",
+      "stance": "mixed",
+      "confidence": 0.96
+    },
+    {
+      "name": "GlobalFoundries",
+      "ticker": "GFS",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以其相對強勢作為海外成熟製程股同步轉強的例子。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "環球晶",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人提到環球晶及海外矽晶圓相關標的走強，並指出他對法說內容的評價較為保留。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "聯發科",
+      "ticker": "2454",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人用聯發科連續上漲後進入處置的案例說明大型股票也可能面臨交易流動性變化。",
+      "stance": "neutral",
+      "confidence": 0.98
+    },
+    {
+      "name": "被動元件與電容",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人以日本電容廠及美國同業的表現說明題材由 MLCC 擴及鋁電容、電感等品項，也提出股價漲勢可能領先供需缺口。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "伺服器 CPU 與周邊零件",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人將 CPU 配置比的變化連結到插槽、載板與記憶體的單系統用量。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "SanDisk",
+      "ticker": "SNDK",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "問答中主持人延續對記憶體產業的正向看法，並對股價已反映多少成長保留判斷。",
+      "stance": "mixed",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "散熱材料消息與供應商曝險",
+      "summary": "主持人討論材料變動傳聞及個別零件股的跌勢。他指出某項材料當代未採用，未來世代仍可能重新評估。"
+    },
+    {
+      "topic": "成熟製程拉貨與終端需求",
+      "summary": "節目提出記憶體、代工報價及關稅變動可能促使下游提前備貨，短期稼動率及營收上升仍需與手機、個人電腦出貨及後續庫存核對。"
+    },
+    {
+      "topic": "券商授信與槓桿",
+      "summary": "主持人分享部分券商額度偏緊及擔保借款利率上調的經驗，並指出額度接近用罄可能與整體市值及參與者增加有關。"
+    },
+    {
+      "topic": "處置措施、跌停與流動性",
+      "summary": "節目討論大型股進入處置後的成交條件，以及集中持倉、槓桿與連續跌停如何使退出變得困難。"
+    },
+    {
+      "topic": "CPU 配置與被動元件輪動",
+      "summary": "主持人留意每套系統的 CPU 配置及周邊元件需求，並以日美電容及被動元件股走強提醒，價格可能提前反映下半年或後續供需。"
+    },
+    {
+      "topic": "高檔估值與現金配置",
+      "summary": "主持人指出同一市場可同時出現估值偏高與相對合理的標的。問答談到用生活費準備、資產分散及波動耐受度決定現金比重。"
+    }
+  ],
+  "market_observations": [
+    {
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement",
+      "observation": "主持人轉述 NVIDIA 散熱材料可能調整與 CoWoS 停復線的消息，並觀察相關零件股的反應較 NVIDIA 股價明顯。"
+    },
+    {
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement",
+      "observation": "主持人推測成本上揚與供應疑慮可能讓下游提前備貨，短期稼動率改善後仍可能迎來去庫存。"
+    },
+    {
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement",
+      "observation": "主持人觀察部分券商額度收緊及利率調升，認為單靠額度使用率難以判斷個別投資人的槓桿程度。"
+    },
+    {
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement",
+      "observation": "主持人認為被動元件股走勢可能提前反映供需缺口，也提出股價先行後進入整理的可能。"
+    },
+    {
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation",
+      "observation": "可比對終端出貨、通路庫存、晶圓廠稼動率及訂單調整，檢驗成熟製程拉貨是否轉成持續消耗。"
+    },
+    {
+      "time_sensitivity": "weeks",
+      "evidence_type": "derived_interpretation",
+      "observation": "可分別觀察券商額度、擔保利率、成交深度與實際賣壓，檢查資金供給限制是否擴大成市場流動性問題。"
+    },
+    {
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation",
+      "observation": "可按平台及世代核對材料認證、量產採用與零件商營收占比，再估算設計變更對各供應商的影響。"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-02T06:52:45Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
