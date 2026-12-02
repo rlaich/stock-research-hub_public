@@ -5,9 +5,16 @@
     "platform": "vocus",
     "room_url": "https://vocus.cc/salon/6908b98efd89780001cb1d32/room/6908c04d5ed52e53fa5821e4"
   },
-  "generated_at": "2026-11-29T02:42:49+00:00",
-  "episode_count": 74,
+  "generated_at": "2026-12-02T17:05:03+00:00",
+  "episode_count": 75,
   "episodes": [
+    {
+      "episode": 719,
+      "date": "2026-12-02",
+      "title": "2026-12-02-股癌-EP719-逐字稿",
+      "source": "vocus",
+      "source_url": "https://vocus.cc/article/6b0ffb4bfd89780001bce82b"
+    },
     {
       "episode": 718,
       "date": "2026-11-28",
