@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 719,
+    "date": "2026-12-02",
+    "title": "2026-12-02-股癌-EP719-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6b0ffb4bfd89780001bce82b",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "本集從巴菲特的投資理念談到價格、持倉流動性與經營者誠信，再討論 2026 年 12 月初股市反彈後的資金配置。主持人以算力租用限制、融資與不同 GPU 世代的租價為例，分析 AI 需求能否填補區域訂單空窗。他也討論衛星與資安股的相對強勢，並提醒監管核准、發射節奏與供應商收入各有時間差。問答補充，即使部分零件仍缺貨，股價也可能已反映成長預期。公司、政策、報價與缺料消息均依節目當時的轉述或假設呈現。"
+  },
+  "entities": [
+    {
+      "name": "華倫・巴菲特",
+      "ticker": null,
+      "market": null,
+      "entity_type": "other",
+      "mention_context": "主持人回顧巴菲特對其投資理念的影響，包括在可接受價格買入優質企業、考量部位退出成本，以及檢視經營層過往的誠信紀錄。",
+      "stance": "positive",
+      "confidence": 0.99
+    },
+    {
+      "name": "NVIDIA",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以 NVIDIA 太空運算消息討論衛星供應鏈，也把政策與聽證相關說法列為波動來源。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "CoreWeave",
+      "ticker": "CRWV",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為節目提到的募資結果有助緩和部分近期融資疑慮，並持續觀察資料中心資金條件。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "SpaceX",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以 SpaceX 討論衛星部署時程與算力出租價格，並提醒市場可能把監管數字過快換算為出貨。",
+      "stance": "mixed",
+      "confidence": 0.99
+    },
+    {
+      "name": "Anthropic",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將 Anthropic 與其他模型業者列為可能承接部分算力供應的需求方，並以節目轉述的租用關係說明。",
+      "stance": "neutral",
+      "confidence": 0.97
+    },
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人指出，個股的相對估值會隨其他標的價格改變。問答另談單一股與長期指數配置的差異。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "太陽誘電",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人以太陽誘電相關供應鏈缺料的轉述，說明部分零件仍短缺時，相關股票也可能下跌。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "衛星與太空運算",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人觀察衛星族群相對強勢，同時提醒發射頻率、造星進度與市場預期之間可能有落差。",
+      "stance": "mixed",
+      "confidence": 0.99
+    },
+    {
+      "name": "資安產業",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人留意臺美部分資安標的強勢，將其視為反彈中可能形成的新輪動方向。",
+      "stance": "positive",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "價值、動能與持倉流動性",
+      "summary": "主持人認為，估值仍有空間時，順勢加碼也可以符合價值判斷。部位變大後，退出對價格的影響、買入價格與經營層誠信更重要。"
+    },
+    {
+      "topic": "算力訂單空窗與租價口徑",
+      "summary": "主持人推演中國客戶租用受限後，其他市場可能填補需求，但中間仍可能出現報價空窗。他也指出整體租價與 H200 等特定規格的報價可能同時朝不同方向變化。"
+    },
+    {
+      "topic": "衛星核准、部署及營收節奏",
+      "summary": "主持人將太空運算消息視為題材進展，並指出監管核准的規模需與製造、發射與實際部署分別核對。"
+    },
+    {
+      "topic": "反彈下的現金與相對強弱",
+      "summary": "主持人談到反彈接近季線時提高現金比重的個人決策，並留意衛星和資安領先、部分既有 AI 硬體題材較弱的情況。"
+    },
+    {
+      "topic": "供應短缺與股價預期",
+      "summary": "問答談到被動元件、光通訊及部分記憶體供給仍緊，但股價可能已反映樂觀盈餘與估值假設，後續走勢也受資金輪動影響。"
+    },
+    {
+      "topic": "長期指數配置與反彈買盤",
+      "summary": "主持人將臺灣、美國與全球指數視為不同曝險選擇，並在問答討論回購、賣壓消退與短線買盤如何共同影響反彈。"
+    }
+  ],
+  "market_observations": [
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "主持人認為，若其他市場能接手受限區域的算力需求，整體影響可能集中於轉換期，但短期報價仍有波動空間。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "weeks",
+      "observation": "主持人轉述對整體算力租價與成熟設備報價的不同說法，提出兩者可能涵蓋不同產品及計價範圍。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "主持人提醒，衛星部署速度受產製和發射能力限制，將監管核准數量直接攤為近年出貨容易高估。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "weeks",
+      "observation": "主持人觀察部分零件仍有缺貨情形，但認為這未必帶來股價續漲，因為市場可能已反映多年成長與較高估值。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "可用同代 GPU、相近租期的成交價，以及利用率、新約與交付量對照，檢驗區域訂單轉移後的真實需求。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "可按監管核准、衛星製造、發射與啟用的實際進度建立里程碑，再與各供應商的訂單及收入確認時間核對。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "weeks",
+      "observation": "要辨識反彈能否延續，可同時追蹤新高家數、成交廣度與財務預估修正，觀察領先是否擴及更多族群。"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-03T06:17:47Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
