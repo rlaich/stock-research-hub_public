@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 659,
+    "date": "2026-05-06",
+    "title": "2026-05-06-股癌-EP659-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bc040fd89780001f95328",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "本集回顧 2026 年 5 月被動元件、伺服器 CPU 與客製化 ASIC 的資金輪動。主持人以交期通知及高階料供應緊張討論被動元件需求，並推演國際大廠調整產能後，臺系廠商可能承接部分訂單。節目以 AMD 和 Intel 的法說內容討論代理式 AI 與推論如何增加 CPU 需求，也比較不同 ASIC 專案的估值與量產驗證。軟體部分以 Palantir 為例，討論企業導入 AI 時對資料品質的要求，以及如何從財務表現檢驗產品價值。問答補充券商授信、持有週期與以淨值衡量回撤的觀點。公司展望、供應鏈分工及報價線索均按節目當時的轉述或推測呈現。"
+  },
+  "entities": [
+    {
+      "name": "國巨",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人將國巨的 AI 說明活動視為市場提高對臺系被動元件關注度的事件。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "信昌電",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人指出信昌電的通知針對出貨交期，市場則據此推測日後可能調價。",
+      "stance": "mixed",
+      "confidence": 0.99
+    },
+    {
+      "name": "三星電機",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人將三星電機與村田列為高階被動元件供應商，用來說明高階與一般料號的需求來源可能不同。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "村田製作所",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人將村田視為高階供應商，並推演國際大廠轉配產能時可能帶來訂單外溢。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "AMD",
+      "ticker": "AMD",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人轉述公司對伺服器 CPU 市占及 AI 資料中心營收的信心，並視為伺服器 CPU 需求成長的線索。",
+      "stance": "positive",
+      "confidence": 0.99
+    },
+    {
+      "name": "Intel",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人引用 Intel 對代理式 AI 與推論工作負載的說法，與 AMD 的伺服器展望相互對照。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "創意電子（GUC）",
+      "ticker": "3443",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人把創意與 Google 相關 ASIC 題材連結，認為市場先前已反映部分預期。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "世芯-KY",
+      "ticker": "3661",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人將世芯與 Amazon Trainium 題材連結，並把股價轉強放在整體 ASIC 與伺服器輪動中觀察。",
+      "stance": "positive",
+      "confidence": 0.99
+    },
+    {
+      "name": "聯發科",
+      "ticker": "2454",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人認為股價已反映相當多的成長預期，並指出市場對主晶片分工的說法仍需驗證。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "Palantir",
+      "ticker": "PLTR",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以 AIP 討論企業應用對資料品質及輸出精確度的要求，並重視財務數字與利潤率能否支持產品論述。",
+      "stance": "positive",
+      "confidence": 0.99
+    },
+    {
+      "name": "世界先進",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人轉述部分成熟製程新廠產能已獲預訂及利用率偏高的說法，將其列為可繼續研究的輪動對象。",
+      "stance": "mixed",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "被動元件交期與產能排擠",
+      "summary": "節目討論 MLCC、鉭電容與鋁電容的高階供給，以及臺系廠商可能同時受惠於直接出貨與訂單外溢的情境。"
+    },
+    {
+      "topic": "代理式 AI 與伺服器 CPU",
+      "summary": "主持人認為 CPU 類股先出現相對強勢，後續再由工作負載與法說展望補充產業依據。"
+    },
+    {
+      "topic": "ASIC 分工與市場估值",
+      "summary": "節目對照 Google、Amazon 相關題材，並以聯發科分工為例，說明市場預期還需要設計與量產證據支持。"
+    },
+    {
+      "topic": "企業 AI 的輸出品質與軟體分化",
+      "summary": "主持人以 Palantir 討論帳務、法遵與客戶流程要求精確輸出，也指出企業預算移向 AI 基礎建設時，軟體公司仍須靠營收、毛利及展望展現差異。"
+    },
+    {
+      "topic": "行情輪動與部位風險",
+      "summary": "主持人談及主流族群高檔整理後的輪動選項，也分享券商額度收緊及以淨值和百分比觀察回撤的方式。"
+    }
+  ],
+  "market_observations": [
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "weeks",
+      "observation": "主持人指出交期延長可能提供供給緊張的早期線索，後續是否漲價仍需觀察實際報價。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "節目以 AMD 和 Intel 對伺服器需求的說法，支持代理式 AI 與推論工作負載可能推升 CPU 用量的觀點。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "主持人認為部分軟體公司仍可能在企業預算移轉中維持表現，並以財務數字、利潤率及公司展望檢驗。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "weeks",
+      "observation": "主持人表示，他觀察到部分券商新開戶額度有限，並以此討論高檔行情中的槓桿使用。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "可按元件規格追蹤交期、成交價格和新產能，並以客戶營收組合檢驗臺系供應商受惠來自高階出貨或一般料號外溢。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "評估伺服器 CPU 及 ASIC 題材時，可對照平台配置、設計分工、量產與實際出貨，再檢查市場估值採用的成長假設。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "評估企業 AI 軟體時，可觀察正式上線、續約、推論成本和利潤率，檢驗試用是否形成可持續收入。"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-04T06:15:17Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
