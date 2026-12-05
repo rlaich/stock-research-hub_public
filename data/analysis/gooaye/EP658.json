@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 658,
+    "date": "2026-05-02",
+    "title": "2026-05-02-股癌-EP658-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bc016fd89780001f949e0",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "本集從軟體工程工作重新分工談到 AI 對企業軟體的影響。主持人以 Atlassian 的席次表現、Palantir 的現場導入模式、Adobe 的專業工作流程與 Salesforce 的產品轉型，說明不同軟體的替代壓力各異。硬體部分討論 Google TPU 世代的封裝分工、備援方案與良率，以及自研 ASIC 與通用 GPU 並行採購的可能。問答另談記憶體成本、聯發科 ASIC 展望與邊緣部署。公司展望、產能分工與訂單消息均按節目當時的轉述或研判呈現。"
+  },
+  "entities": [
+    {
+      "name": "Atlassian",
+      "ticker": "TEAM",
+      "market": "US",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.99,
+      "mention_context": "主持人以財報中的席次擴張說明，部分 SaaS 客戶仍可能增加使用人數，值得與市場原先的預期比對。"
+    },
+    {
+      "name": "Palantir",
+      "ticker": "PLTR",
+      "market": "US",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.99,
+      "mention_context": "主持人認為現場部署工程師、資料整合與客戶流程經驗，有助於把生成式工具接入實際企業決策。"
+    },
+    {
+      "name": "Adobe",
+      "ticker": "ADBE",
+      "market": "US",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.98,
+      "mention_context": "主持人認為初階影像生成可能受到通用 AI 工具競爭，並轉述設計與攝影從業者仍重視專業流程的精確控制。"
+    },
+    {
+      "name": "Salesforce",
+      "ticker": "CRM",
+      "market": "US",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.98,
+      "mention_context": "主持人以 Agentforce 與獨立於傳統操作介面的架構，討論公司如何保留企業工作流程與變現機會。"
+    },
+    {
+      "name": "NVIDIA",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.99,
+      "mention_context": "主持人引用黃仁勳對工作任務與職務責任的討論，另指出雲端業者仍可能在自研加速器之外採購 NVIDIA GPU。"
+    },
+    {
+      "name": "Google",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.98,
+      "mention_context": "節目以 Google TPU 封裝方案與客戶自有機房部署討論雲端業者的供應選擇。個別晶片世代的分工屬節目轉述或推測。"
+    },
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.98,
+      "mention_context": "主持人討論其先進製程與 CoWoS 供應，以及部分產品保留台積電封裝路徑的可能性。"
+    },
+    {
+      "name": "Intel",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.98,
+      "mention_context": "主持人將 Intel 列入部分 TPU 產品的後段封裝情境，認為後續仍需核對良率與量產安排。"
+    },
+    {
+      "name": "聯發科",
+      "ticker": "2454",
+      "market": "TW",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.99,
+      "mention_context": "節目將先進封裝人事消息與 ASIC 業務成長放在同一脈絡，但保留對合作路線及市場盈餘估算的判斷。"
+    },
+    {
+      "name": "記憶體供應鏈",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "stance": "positive",
+      "confidence": 0.97,
+      "mention_context": "主持人以供應商與終端業者的說法討論記憶體供給與成本，並提醒產業基本面和區域股價走勢可能不同步。"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "AI 自動化與軟體職務責任",
+      "summary": "主持人認為加速寫程式只改變部分流程，軟體工程師仍需驗證輸出、整合系統及承擔交付責任。"
+    },
+    {
+      "topic": "SaaS 席次與企業導入",
+      "summary": "節目用席次擴張、現場導入和專業流程等案例，說明 AI 對軟體公司的影響取決於客戶使用場景與產品黏著度。"
+    },
+    {
+      "topic": "TPU 封裝選擇與備援",
+      "summary": "主持人轉述不同晶片世代可能採用不同後段封裝方案，也指出人才流動與市場傳聞仍需經實際良率和量產驗證。"
+    },
+    {
+      "topic": "雲端自研 ASIC 與 GPU 採購",
+      "summary": "主持人以內部模型和外部雲端客戶的需求差異，說明雲端業者同時配置自研晶片與通用 GPU 的理由。"
+    },
+    {
+      "topic": "記憶體成本與 ASIC 估值預期",
+      "summary": "問答討論終端設備的記憶體成本，以及 ASIC 法說與券商情境估算的差距，提醒區分公司說法和市場推估。"
+    },
+    {
+      "topic": "邊緣部署的需求條件",
+      "summary": "主持人從低延遲、資料流量和客戶自有機房的部署需求討論邊緣運算，認為近期仍需觀察實際採用的契機。"
+    }
+  ],
+  "market_observations": [
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "主持人以 Atlassian 的席次表現質疑所有企業軟體席次都會隨 AI 普及而縮減的看法。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "主持人轉述 Google TPU 可能保留不同後段封裝路線，並指出在較早世代尚未放量時，對下一世代分工下定論仍嫌過早。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "主持人認為自研 ASIC 與通用 GPU 可因客戶和工作負載不同而並行，短期重點是供應與市占變化。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "weeks",
+      "observation": "主持人認為記憶體供需及終端成本說法仍偏正向，但臺灣相關個股未必與海外同業同步。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "可綜合使用席次、用量、續約和推論成本，檢驗 AI 功能是在擴大付費需求，或只改變企業軟體的計價方式。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "可按晶片世代比對封裝驗證、量產良率及客戶出貨，辨識封裝備援設計何時轉化為營收。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "可按工作負載對照雲端 GPU 採購、自研晶片部署與客戶續用情況，區分總需求擴大和單一平台市占轉移。"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-05T06:15:53Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
