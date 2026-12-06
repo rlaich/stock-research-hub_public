@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 720,
+    "date": "2026-12-05",
+    "title": "2026-12-05-股癌-EP720-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6b13e853fd897800014270da",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "本集討論反彈後衛星、資安及軟體的相對強勢，以及部分 AI 硬體的報價與資金變化。主持人認為資安事件可能帶動企業及政府增加預算，但產品支出能否降低風險，仍取決於事件成因與員工訓練。他以 2021 年的經驗說明高估值軟體可能同時面臨獲利與估值下修，並分享保留現金、控制部位與考量流動性的做法。創投段落則談到臺灣獨立遊戲團隊、海外商務開發與發行篩選。公司動向、監管情境及市場表現依節目當時的觀察或轉述呈現。"
+  },
+  "entities": [
+    {
+      "name": "CrowdStrike",
+      "ticker": "CRWD",
+      "market": "US",
+      "entity_type": "company",
+      "stance": "mixed",
+      "mention_context": "主持人以端點資安服務為例，討論採購工具與改善員工識別釣魚訊息能力的差別。",
+      "confidence": 0.97
+    },
+    {
+      "name": "Palo Alto Networks",
+      "ticker": "PANW",
+      "market": "US",
+      "entity_type": "company",
+      "stance": "mixed",
+      "mention_context": "節目將其產品列為企業採購的例子，並提出工具是否適用須回到事件成因來看。",
+      "confidence": 0.97
+    },
+    {
+      "name": "Anthropic",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "company",
+      "stance": "mixed",
+      "mention_context": "主持人將其列入軟體題材與企業資安、資料治理的討論，並提醒高預期下若行情反轉，回撤可能偏大。",
+      "confidence": 0.97
+    },
+    {
+      "name": "衛星供應鏈",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "stance": "mixed",
+      "mention_context": "主持人觀察衛星族群在這波反彈相對強勢，也留意市場估算偏離可驗證需求的風險。",
+      "confidence": 0.97
+    },
+    {
+      "name": "企業資安與數位憑證",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "stance": "mixed",
+      "mention_context": "節目討論資安預算增加的可能性，也轉述數位憑證更新可能形成採購需求的看法。",
+      "confidence": 0.97
+    },
+    {
+      "name": "肖楠資本",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "stance": "positive",
+      "mention_context": "主持人介紹獨立遊戲投資、擴充海外商務開發人力的規劃，以及投資前對團隊、客群與里程碑的評估。",
+      "confidence": 0.97
+    },
+    {
+      "name": "元大台灣50",
+      "ticker": "0050",
+      "market": "TW",
+      "entity_type": "etf",
+      "stance": "positive",
+      "mention_context": "主持人在問答以市值型 ETF 作為長期配置的比較基準，並談到部分主題型產品可能出現溢價。",
+      "confidence": 0.97
+    }
+  ],
+  "topics": [
+    {
+      "topic": "衛星與軟體的相對強弱",
+      "summary": "主持人以反彈期間的族群分化討論市場資金偏好，並觀察衛星及資安在後續修正能否延續相對強勢。"
+    },
+    {
+      "topic": "資安事件、預算與實際防護",
+      "summary": "主持人以釣魚、社交工程與員工訓練說明應先辨識事件成因。預算增加之後，相關支出能否降低風險仍需驗證。"
+    },
+    {
+      "topic": "高估值軟體的回撤風險",
+      "summary": "主持人回顧 2021 年軟體股，指出當盈餘預期與估值倍數一起下修，股價跌幅可能比僅有單項下修更大。"
+    },
+    {
+      "topic": "部位大小與流動性",
+      "summary": "節目分享在不確定性下保留現金與分散部位的個人做法。問答也談到薄量標的的退出難度，以及重新評估持倉時如何看待沉沒成本。"
+    },
+    {
+      "topic": "臺灣獨立遊戲與發行篩選",
+      "summary": "主持人以 G-EIGHT 和遊戲投資經驗，說明面對面接觸團隊、辨識客群、檢查里程碑與發行篩選的價值。"
+    }
+  ],
+  "market_observations": [
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "weeks",
+      "observation": "主持人觀察衛星與資安在這波反彈較強，並把傳統 AI 硬體與新領先族群分開追蹤。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "主持人認為資安支出有上升空間，但事件常涉及人員與流程，採購工具的效果仍須按成因檢驗。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "months",
+      "observation": "主持人指出，部分軟體缺乏穩定盈餘作為估值基準，市場反轉時可能同時下修獲利及估值倍數。"
+    },
+    {
+      "evidence_type": "source_statement",
+      "time_sensitivity": "weeks",
+      "observation": "主持人談到用現金水位和分散配置應對波動，並用成交深度不足的案例解釋為何進場時要先考量退出。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "可對照安全預算的簽約與續約、身分驗證部署及事件成因，檢驗資安需求如何轉成收入與防護成效。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "weeks",
+      "observation": "可用相對強弱、成交廣度及回檔後表現檢驗族群輪動，並將題材價格變化與支出落地分開觀察。"
+    },
+    {
+      "evidence_type": "derived_interpretation",
+      "time_sensitivity": "months",
+      "observation": "評估高估值軟體時，可分別測試成長放慢、利潤率下滑與估值收縮，估算多個假設同時轉弱的影響。"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-06T06:17:03Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
