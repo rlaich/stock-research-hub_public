@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 657,
+    "date": "2026-04-29",
+    "title": "2026-04-29-股癌-EP657-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbfebfd89780001f943eb",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 4 月底台股權值股與中小型股的資金輪動，並討論記憶體、被動元件、英特爾 EMIB 封裝、AI 消費裝置與雲端 CPU。主持人對封裝及伺服器 CPU 需求較樂觀，對 AI 手機銷量及伺服器需求外溢到消費級 CPU 的幅度較保守。問答延伸至大盤配置、擔保維持率與交易部位管理。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人觀察到當時投信買盤與外資賣壓交錯，並討論權值股走強時中小型股承壓的現象。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "聯發科",
+      "ticker": "2454",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人觀察到股價與相關供應鏈走強，並把法說會視為查核先進封裝與 ASIC 進度的節點。節目也提到其可能參與 AI 終端晶片的市場傳聞。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人轉述 EMIB 後段組裝良率的產業訪查，對封裝接單機會較樂觀，對前段晶圓製造短期放量較審慎。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "旺宏",
+      "ticker": "2337",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人轉述管理層法說基調改善，並指出 SLC NAND 與 NOR 的報價表現。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "被動元件",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人指出台股族群在落後部分海外同業後轉強，並把漲價訊息與資金流向列為觀察項目。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "三星電機",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人以其股價表現作為海外被動元件相對強勢的例子。",
+      "stance": "positive",
+      "confidence": 0.92
+    },
+    {
+      "name": "OpenAI",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目討論其與立訊精密合作的 AI 消費裝置消息。主持人對使用者轉換成本與銷量假設持保留態度。",
+      "stance": "neutral",
+      "confidence": 0.97
+    },
+    {
+      "name": "立訊精密",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "節目提及其可能參與 AI 消費裝置，主持人對產品直接挑戰 iPhone 的難度有疑慮。",
+      "stance": "mixed",
+      "confidence": 0.94
+    },
+    {
+      "name": "高通",
+      "ticker": "QCOM",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人提及其可能參與 AI 裝置晶片供應，並質疑市場以未確認的價格及銷量估算貢獻。",
+      "stance": "neutral",
+      "confidence": 0.94
+    },
+    {
+      "name": "亞馬遜",
+      "ticker": "AMZN",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以 AWS 的 Graviton 部署協議及先前股東信談及的供需情況，說明雲端自研處理器的需求。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "Meta",
+      "ticker": "META",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以 Meta 大規模採用 AWS Graviton 的協議說明其伺服器 CPU 部署動向。",
+      "stance": "neutral",
+      "confidence": 0.98
+    },
+    {
+      "name": "元大台灣50",
+      "ticker": "0050",
+      "market": "TW",
+      "entity_type": "etf",
+      "mention_context": "主持人在問答中將其列為廣泛參與台股大盤的簡單工具。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "富邦台50",
+      "ticker": "006208",
+      "market": "TW",
+      "entity_type": "etf",
+      "mention_context": "主持人將其與 0050、VTI 並列為他偏好的核心配置工具。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "Vanguard 全市場股票 ETF",
+      "ticker": "VTI",
+      "market": "US",
+      "entity_type": "etf",
+      "mention_context": "主持人將其列為希望廣泛參與美股、較少依賴主動選股的工具。",
+      "stance": "positive",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "台股權值股與中小型股輪動",
+      "summary": "主持人回顧台積電走強、光通訊等中小型股承壓，以及隔日部分反彈的情形。其後轉強的記憶體與被動元件，是他觀察資金輪動的兩個重點。"
+    },
+    {
+      "topic": "EMIB 組裝良率與載板瓶頸",
+      "summary": "主持人的產業訪查分別談到英特爾後段組裝與載板埋入電容的良率。他認為前者若能穩定，可能增加封裝接單機會，仍需後續公開資訊與量產表現驗證。"
+    },
+    {
+      "topic": "AI 終端裝置的採用門檻",
+      "summary": "主持人以 AI Pin 的經驗與現有手機的應用程式生態，討論代理式介面的吸引力、換機誘因與競品跟進速度。"
+    },
+    {
+      "topic": "雲端 CPU 需求與消費級外溢",
+      "summary": "節目以 Meta 與 AWS 的 Graviton 協議談伺服器 CPU 需求。主持人比較記憶體排擠效應，對消費級 CPU 能否在終端偏弱時複製漲勢較審慎。"
+    },
+    {
+      "topic": "大盤配置、槓桿與交易彈性",
+      "summary": "問答涵蓋主動型 ETF 的長期績效門檻、擔保維持率與現金流、部位流動性，以及依個股波動和交易期限調整出場規則。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人描述當時台積電遇到外資賣壓，中小型股在權值股上攻時明顯走弱，隔日則有部分反彈。他對短期資金主流仍有保留。",
+      "time_sensitivity": "days",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人指出旺宏法說轉為樂觀，並關注 SLC NAND 與 NOR 報價。台股被動元件也在先前落後部分海外同業後轉強。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人轉述的產業訪查稱，英特爾 EMIB 後段組裝良率約九成，部分載板批次的埋入電容良率約三至四成。這兩個數字分屬不同環節，仍待公開資料確認。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "評估 EMIB 的接單機會，可分別追蹤合格載板供給、組裝端的穩定產出與客戶量產時程。單一站點的良率不足以估算整體交付量。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人提到 AI 終端晶片約 120 美元的市場傳聞，並對直接套用高銷量預估持保留態度，理由包括既有應用程式習慣與同業跟進能力。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "估算 AI 終端對供應商的貢獻時，可分別查核產品採用率、單機晶片價值及供貨分配。具備代理式介面仍須轉化為可持續的裝置需求。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人以一千萬核心和每顆 192 核心作示例，將 Graviton 部署量級換算為約 5.2 萬顆晶片。這是節目的情境推算，協議實際晶片數仍未由該推算確認。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "即使伺服器 CPU 需求推動產能重新分配，消費級 CPU 報價仍取決於各產品線能共用多少產能，以及終端需求能否承接供給變化。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "槓桿壓力測試可同時考慮擔保品共跌、短期補繳能力與成交深度。把交屋等固定支出納入現金流情境，有助估計被迫賣出的風險。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-07T06:37:07.975Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
