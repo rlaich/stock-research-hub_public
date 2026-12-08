@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 656,
+    "date": "2026-04-25",
+    "title": "2026-04-25-股癌-EP656-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbfc0fd89780001f93c83",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 4 月下旬台股急跌後的部位調整。主持人把投信持股上限調整視為台積電的潛在資金催化因素，並討論外資賣壓與中小型股輪動。他也檢視英特爾財報後的 CPU 行情、伺服器機櫃的處理器配置，以及 Google 第八代 TPU 的供應分工。節目中的買盤、估值與出貨數字有各自的假設與查證條件。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人表示當時減持部分中小型股並提高台積電部位，理由包括投信配置空間、相對估值與資金動能。他把外資大量賣超列為主要風險。",
+      "stance": "positive",
+      "confidence": 0.99
+    },
+    {
+      "name": "聯發科",
+      "ticker": "2454",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人重新檢視 Google 第八代 TPU 的分工，認為訓練晶片可能是聯發科的切入點，並提醒先進封裝進度仍有變數。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "博通",
+      "ticker": "AVGO",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將博通與聯發科並列為第八代 TPU 的設計供應商，並修正自己早先對兩家分工的看法。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "Alphabet",
+      "ticker": "GOOGL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以 Google 第八代 TPU 8T 與 8i 的發表為背景，分析訓練與推論晶片對供應鏈的影響。",
+      "stance": "neutral",
+      "confidence": 0.96
+    },
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人把當時財報表現視為 CPU 類股走強的催化因素，同時提醒股價急漲後的追價風險。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "邁威爾科技",
+      "ticker": "MRVL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以其股價多次嘗試突破為例，說明產業論點成立與交易時點獲利之間仍有落差。",
+      "stance": "neutral",
+      "confidence": 0.93
+    },
+    {
+      "name": "輝達",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人談 AI 股預期本益比時，將輝達與台積電列為他眼中相對便宜的例子。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "元大台灣50",
+      "ticker": "0050",
+      "market": "TW",
+      "entity_type": "etf",
+      "mention_context": "主持人列為一般投資人可用來建立台股核心配置的工具。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "富邦台50",
+      "ticker": "006208",
+      "market": "TW",
+      "entity_type": "etf",
+      "mention_context": "主持人與 0050 並列，作為他偏好的台股核心配置選項。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "臺股加權股價指數",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "index",
+      "mention_context": "主持人以台積電在指數中的權重解釋基金經理人管理基準偏離的動機，也提及台指期在相對表現交易中的用途。",
+      "stance": "neutral",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "投信配置上限與台積電資金流",
+      "summary": "主持人把節目所討論的持股上限調整視為事件驅動因素，並依基金規模估算潛在買盤。情境能否成立取決於合格基金的實際增持、申購資金與外資賣壓。"
+    },
+    {
+      "topic": "權值股集中與中小型股輪動",
+      "summary": "主持人認為部分基金若透過出售原有持股來加碼台積電，中小型股可能先承壓，之後才有機會在資金重新平衡時回流。"
+    },
+    {
+      "topic": "伺服器 CPU 與加速器配置",
+      "summary": "主持人看好 CPU 在邊緣 AI 與伺服器的需求，但依當時觀察，主流機櫃配置尚未支持市場流傳的一比一假設。"
+    },
+    {
+      "topic": "Google TPU 世代更新與供應分工",
+      "summary": "主持人針對 8T 與 8i 討論聯發科、博通的分工，並轉述產業訪查對訓練與推論晶片出貨組合的推估。"
+    },
+    {
+      "topic": "交易紀律與長期資本",
+      "summary": "節目談到急跌時調節曝險、分享持股時的利益衝突，以及長青基金陪伴新創團隊的長期持有方式。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人表示台股急跌時曾縮減部位，隔日把一部分資金轉向台積電。他將這項調整連結到當時的市場走勢與投信配置政策討論。",
+      "time_sensitivity": "days",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人以適用基金都把台積電權重拉至 25% 為假設，粗估約十萬張等級的增量，並用三萬至五萬張作較低情境。他同時指出，當時單日投信買超僅約一千多張。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "額度增加提供配置空間，實際買盤仍要看基金適用範圍、原持股比重、申購淨流入與經理人調整速度。以累計法人買賣超搭配基金持股變化，可檢驗當時的資金輪動假設。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人用每股盈餘 140 元乘上 20 倍本益比，示範台積電在其假設下的估值約為 2,800 元。這是節目中的情境估算。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "若基金主要透過賣出既有持股來增持台積電，其他持股的資金壓力會比透過申購新資金增持時大。指數表現與個股漲跌家數可用來觀察集中程度。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人轉述產業訪查，稱聯發科參與第八代 TPU 的訓練晶片設計。他估計訓練晶片數量可能略多於推論晶片，兩者也可能接近一比一。分工與出貨量仍待確認。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為伺服器 CPU 需求有延續空間，但指出當時所見的主流機櫃尚未普遍採用 CPU 與 GPU 或 ASIC 一比一的配置。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "估算 CPU 或 TPU 供應商的營收機會時，可分別檢視實際配置、各型號出貨組合、供應份額及量產時程。股價走勢本身無法驗證這些假設。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-08T06:49:39.081Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
