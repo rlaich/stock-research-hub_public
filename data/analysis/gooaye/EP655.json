@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 655,
+    "date": "2026-04-22",
+    "title": "2026-04-22-股癌-EP655-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbf96fd89780001f93657",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 4 月台股急漲、興櫃交易升溫與跨市場族群輪動。主持人反思短期績效比較對動能交易的影響，並討論 Google 客製晶片供應分工、聯發科專案對英特爾封裝的依賴，以及邁威爾專案出貨量仍待確認。問答延伸至光通訊財報波動、週線趨勢與 BMC 題材的交易時點。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "聯發科",
+      "ticker": "2454",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人提到其股價連續走強，並把 Google 後續專案的晶片出貨與英特爾先進封裝表現連在一起。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將 EMIB 的良率與量產進度列為聯發科相關專案的潛在風險。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "邁威爾科技",
+      "ticker": "MRVL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人討論該公司參與 Google 客製晶片專案的可能貢獻，認為推論加速器及記憶體處理單元的數量與獲利仍難估計。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "Alphabet",
+      "ticker": "GOOGL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人稱 Google 的客製晶片供應商增加，並認為需求規模可能容納多家設計夥伴。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "博通",
+      "ticker": "AVGO",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為新增設計供應商對博通的影響有限，理由是他看好 Google 的整體需求。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人把 CoWoS 視為特定專案可能採用的替代封裝路徑，並在問答表示自己長期持有台積電。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "三星電機",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人以其股價為例，對照海外被動元件與台股同類公司的相對強弱。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "Vishay Intertechnology",
+      "ticker": "VSH",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以其股價走勢作為美股被動元件族群走強的例子。",
+      "stance": "positive",
+      "confidence": 0.94
+    },
+    {
+      "name": "Applied Optoelectronics",
+      "ticker": "AAOI",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以財報與財測前後的劇烈波動說明長線論點、進出場時機及賣出後踏空的取捨。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "Lumentum",
+      "ticker": "LITE",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人看好其較長期的趨勢，將當時短期盤整放在整體行情快速輪動的背景下解讀。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "Coherent",
+      "ticker": "COHR",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人與 Lumentum 並列討論，表示短期走勢落後其他熱門題材時，仍應依原定持有期限評估。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "新唐",
+      "ticker": "4919",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以雲端服務商的 BMC 題材為例，指出早期供應線索與後來股價反應之間曾相隔一段時間。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "信驊",
+      "ticker": "5274",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以其股價表現作為當時市場關注 BMC 題材的背景。",
+      "stance": "neutral",
+      "confidence": 0.92
+    }
+  ],
+  "topics": [
+    {
+      "topic": "急漲行情與績效比較",
+      "summary": "主持人描述 2026 年 4 月的急漲與興櫃異常強勢，並反思同儕短期績效如何改變自己的換股門檻。他提到資金規模、流動性與風險調整後報酬會影響比較結果。"
+    },
+    {
+      "topic": "跨市場相對強弱",
+      "summary": "節目對照台灣、韓國與美國記憶體股，以及台灣、日本、韓國與美國的被動元件股。主持人表示當時把一部分動能交易轉往日本被動元件。"
+    },
+    {
+      "topic": "Google 客製晶片與封裝依賴",
+      "summary": "主持人討論邁威爾的推論加速器與記憶體處理單元，並把聯發科後續專案的出貨風險連結到英特爾 EMIB。他也提及台積電 CoWoS 是可能的替代路徑。"
+    },
+    {
+      "topic": "財報事件與部位管理",
+      "summary": "問答以美股光通訊公司為例，討論財測相對市場預期的落差、財報前降低曝險的代價，以及核心持有和短線動能部位的分工。"
+    },
+    {
+      "topic": "趨勢確認與題材提前反映",
+      "summary": "主持人以週線箱型與成交量說明趨勢變化，也用 BMC 題材舉例說明，產業判斷可能早於市場定價，期間仍可能發生回檔。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人稱當時台股在約一個月內大漲約 6,000 點，部分興櫃股票快速上漲。他也表示，身邊的短期績效比較一度使他減碼走勢仍強、漲幅相對較慢的標的。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "依主持人當時的觀察，台股記憶體相對部分韓股與美股同業轉弱。台股被動元件雖處高檔，漲勢仍落後部分日本、韓國與美國同業。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人轉述 AI 伺服器平台可能遞延的供應鏈說法，並以先前 GB200 的良率與組裝問題為例，分享他對後續改善的看法。節目未提供可確認實際交付時程的數據。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人稱邁威爾參與代號 Camel 的記憶體處理單元，並表示現有資訊仍不足以估計該專案與推論加速器的出貨或獲利貢獻。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "依主持人轉述，Google 的後續專案可能採用英特爾先進封裝。若 EMIB 量產表現不及預期，聯發科相關出貨可能受影響，CoWoS 轉單也是他提出的情境。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "可依客戶確認、封裝驗證、可用產能和實際出貨量逐步評估客製晶片專案。設計供應商增加本身無法推算任一家供應商的收入。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人以光通訊個股為例，指出美股財測即使上修，若幅度低於市場預期仍可能引發下跌。財報前減碼可降低單次波動，也可能錯過跳空上漲。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "急漲後可用上漲家數、量能分布與領漲族群持續性，區分資金是否有序輪動，或只集中在少數高波動標的。個股落後大盤時，也可用同一組指標判斷是族群輪動還是相對走弱。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-09T06:47:42.659Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
