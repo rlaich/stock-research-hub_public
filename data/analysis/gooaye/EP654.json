@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 654,
+    "date": "2026-04-18",
+    "title": "2026-04-18-股癌-EP654-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbf6bfd89780001f93026",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 4 月中旬台美股強勢行情。主持人討論台積電財測與廠務股、被動元件漲價、伺服器 CPU 與 GPU 備料可能造成的零件供給壓力，以及企業 AI 用量能否轉化為產品與獲利。問答延伸至 CPO 元件與測試機會。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人認為財測偏強，並將資本支出靠近原區間上緣解讀為信心訊號。",
+      "stance": "positive",
+      "confidence": 0.99
+    },
+    {
+      "name": "漢唐",
+      "ticker": "2404",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以其股價轉強為例，指出廠務股在台積電維持資本支出區間時仍有表現。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "國巨",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人轉述法說會提到 MLCC 供需變化，並指出管理層對 AI CPU 帶來的增量需求維持審慎措辭。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "Vishay Intertechnology",
+      "ticker": "VSH",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以其股價上漲作為美國被動元件族群走強的例子。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "金居",
+      "ticker": "8358",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以基本面受到看好、股價仍盤整的情況說明籌碼集中可能影響行情。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人討論伺服器 CPU 供給偏緊時的漲價空間，並保留漲價利益落在製造商或通路端的判斷。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "超微",
+      "ticker": "AMD",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人與英特爾並列討論，將其納入伺服器 CPU 供給與報價的觀察。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "輝達",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人討論 Blackwell 相關物料清單與備料時點，以及備料啟動後可能面臨的元件產能壓力。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "Uber",
+      "ticker": "UBER",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以節目引用的 Azure AI 額度消耗消息，提出觀察產品與財務成果的問題。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "微軟",
+      "ticker": "MSFT",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "Azure 在節目中作為企業 AI 使用量與雲端資源需求的案例。",
+      "stance": "neutral",
+      "confidence": 0.94
+    },
+    {
+      "name": "蘋果",
+      "ticker": "AAPL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人提出市場未來可能重新評估 AI 投資強度與現金流，並以蘋果作為情境例子。",
+      "stance": "positive",
+      "confidence": 0.93
+    },
+    {
+      "name": "共同封裝光學（CPO）",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人在問答中看好 CPO 的元件與測試相關機會，並表示對可插拔光模組的掌握較有限。",
+      "stance": "positive",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "台積電財測與廠務股",
+      "summary": "主持人把資本支出接近原區間上緣與未正式調高區間分開解讀，並討論廠務股的估值與資金動能。"
+    },
+    {
+      "topic": "被動元件漲價與資金輪動",
+      "summary": "節目討論 MLCC、電感和電阻，以及用稼動率辨識漲價原因。主持人也比較台灣記憶體股與海外同業的走勢。"
+    },
+    {
+      "topic": "伺服器 CPU 與 GPU 備料競爭",
+      "summary": "主持人推測通用伺服器和 AI 伺服器可能競逐部分共用元件，並關注插槽等零件的需求及 Blackwell 備料時點。"
+    },
+    {
+      "topic": "企業 AI 支出與可衡量成果",
+      "summary": "主持人以 Uber 的 Azure 用量消息討論 AI 採用，並提出檢視產品交付、客戶付費意願、毛利與淨利。"
+    },
+    {
+      "topic": "CPO 元件與測試",
+      "summary": "問答討論 CPO 元件、良率與測試設備，主持人表示其研究重點在 CPO，對可插拔光模組的看法較保留。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人表示，台積電資本支出展望靠近原區間上緣，該次法說維持原有區間。他注意到廠務股在這個時點轉強。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人稱當時收到電阻漲價通知，提出金屬成本轉嫁與供需轉緊兩種解讀，並將稼動率列為待觀察項目。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "若電阻報價調升同時伴隨稼動率上升、交期拉長，供需轉緊的解讀較有依據。若交期穩定且調幅接近原料成本變化，可優先檢驗成本轉嫁。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人認為通用與 AI 伺服器需求可能帶動 CPU 插槽及其他元件，並轉述部分 Blackwell 相關供應商在備料前的稼動率已接近滿載。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "評估伺服器零件是否供不應求，可依物料清單確認共用零件，再以採購量、交期與通路庫存判斷是否出現排擠。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人引用 Uber 提早用完 Azure AI 額度的消息，並把公司能否交付產品、改善毛利或增加淨利列為後續檢驗重點。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "AI 用量增加可能推升運算需求。對採用企業，可用每項已交付流程的成本、實際使用量及毛利變化衡量效益，避免把用量直接等同於投資回報。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-10T06:17:41.445Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
