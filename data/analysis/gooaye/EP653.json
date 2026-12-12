@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 653,
+    "date": "2026-04-16",
+    "title": "2026-04-16-股癌-EP653-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbf40fd89780001f929e7",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 4 月中旬台美股回升。主持人討論聯發科、博通與邁威爾在 Google 客製晶片的分工與放量條件，並追蹤伺服器 CPU 需求和被動元件漲價。問答延伸至 AI token 價格、備兌買權的上漲空間取捨，以及啟碁衛星訂單能否如期轉為獲利。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人用台積電的權重討論台股指數的上行空間，並關注晶圓與先進封裝擴產能否跟上需求。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "聯發科",
+      "ticker": "2454",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人認為手機需求下修與 AI 客製晶片機會同時存在，並把當代 TPU 專案的量產表現視為下一代放量的前提。",
+      "stance": "positive",
+      "confidence": 0.98
+    },
+    {
+      "name": "Alphabet",
+      "ticker": "GOOGL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目討論 Google 的 TPU 供應商分工、採購自主性與資本支出對供應鏈的影響。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "博通",
+      "ticker": "AVGO",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將博通較完整的設計與料件採購服務，和聯發科的分工模式比較。",
+      "stance": "neutral",
+      "confidence": 0.96
+    },
+    {
+      "name": "邁威爾科技",
+      "ticker": "MRVL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人討論其可能參與 Google 的推論加速與記憶體處理專案，並認為距離估算收入仍早。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "高通",
+      "ticker": "QCOM",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以其與聯發科比較手機晶片和客製 AI 晶片的業務比重。",
+      "stance": "neutral",
+      "confidence": 0.93
+    },
+    {
+      "name": "太陽誘電",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人以其多條產品線調價為例，追蹤被動元件報價壓力是否擴大。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "國巨",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人提到當時股價創高，並打算從法說會檢視被動元件需求與缺貨敘事。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "伺服器 CPU",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人認為代理式 AI 可能增加通用與客製 CPU 的需求，並進一步拉動相關零件。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "啟碁",
+      "ticker": "6285",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "問答討論 Starlink 帶來的訂單，並指出關鍵零件供應、出貨時點與毛利會影響最後獲利。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "昇達科",
+      "ticker": "3491",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以其為衛星供應鏈的歷史交易案例，說明產業線索與股價表現的關係。",
+      "stance": "positive",
+      "confidence": 0.92
+    }
+  ],
+  "topics": [
+    {
+      "topic": "Google TPU 的設計分工與放量條件",
+      "summary": "主持人比較由 Google 自行掌握部分設計和採購的合作模式，以及較完整的外包模式。後續放量仍取決於晶片表現、先進封裝供給與客戶資本支出。"
+    },
+    {
+      "topic": "被動元件漲價與伺服器 CPU 需求",
+      "summary": "節目從太陽誘電調價延伸到 MLCC、電感、電阻與鋁電容，並討論 CPU 加單可能拉動其他元件，同時提到重複下單的可能。"
+    },
+    {
+      "topic": "算力供給與 AI token 價格",
+      "summary": "主持人以舊世代 GPU 報價逆勢上漲說明短期供給吃緊，同時預期算力擴張後，長期單位使用價格有下行空間。"
+    },
+    {
+      "topic": "動能交易的機會成本",
+      "summary": "主持人比較日線與週線訊號，並說明強勢行情下，他可能因相對動能改變而降低部分持股比重。問答另談備兌買權在上漲行情的取捨。"
+    },
+    {
+      "topic": "衛星訂單與獲利轉換",
+      "summary": "節目以啟碁為例，區分訂單規模、零件到貨、出貨時點與每股盈餘，並提到光交換器題材的貢獻時程較遠。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人轉述，聯發科參與 Google 兩代 TPU 專案，工作包括 I/O 與後續記憶體緩衝相關設計。他認為現代專案的實際表現會影響下一代放量。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人提到邁威爾可能參與 Google 的推論加速與記憶體處理專案，並表示缺少投片與出貨資訊，當時難以量化獲利貢獻。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "估算客製晶片收入時，可分別查核供應商的設計範圍、是否負責採購高價料件、先進封裝供給與實際出貨。同樣的晶片數量可能對不同分工模式產生不同營收與毛利。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人觀察到多類被動元件出現漲價訊息，特別提到鋁電容與固態聚合物電容供給偏緊，並關注海外同業與國巨法說是否提供相互印證。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "若多地供應商同時出現交期延長、可出貨量受限及實際成交價上調，缺貨情境較有依據。若主要變化集中在下單量，仍需查核客戶是否重複備貨。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人預期單位 AI token 價格長期下降，並以 GPU 報價上漲與無塵室建置進度說明短期算力供給可能跟不上需求。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人稱啟碁取得相當規模的 Starlink 訂單，也指出記憶體等零件不足可能延後出貨，訂單金額折算至每股盈餘時還須考慮毛利。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "比較加速上漲盤與盤整盤的交易結果時，可將持股相對動能、選擇權權利金與被履約後放棄的上漲空間一併納入。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-12T06:57:35.987Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
