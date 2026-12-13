@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 722,
+    "date": "2026-12-12",
+    "title": "2026-12-12-股癌-EP722-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6b1d2ce3fd897800015e66cd",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 12 月中旬的股市修正。主持人以 Nscale 融資消息討論資料中心資產能否轉手與設備供應商的曝險，並區分雲端業者的機櫃規劃與零件採購預估。他也討論輝達在東南亞的算力租賃構想、不同規格叢集的價格，以及波動期間的部位管理與 AI 助理授權。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "Nscale",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "節目轉述其資料中心專案面臨融資壓力的消息，並討論專案資產可能由其他業者接手的情境。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "Dell Technologies",
+      "ticker": "DELL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將其列為 Nscale 消息所牽動的伺服器供應商之一。",
+      "stance": "mixed",
+      "confidence": 0.96
+    },
+    {
+      "name": "Vertiv",
+      "ticker": "VRT",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以其股價反應說明市場如何交易資料中心融資消息，實際專案曝險仍待核實。",
+      "stance": "mixed",
+      "confidence": 0.96
+    },
+    {
+      "name": "卡特彼勒",
+      "ticker": "CAT",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將其列為可能受 Nscale 消息牽動的設備供應商，未量化專案貢獻。",
+      "stance": "mixed",
+      "confidence": 0.94
+    },
+    {
+      "name": "輝達",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人討論東南亞部分業務可能由銷售轉為租賃的構想，關注資產、毛利與現金流的呈現方式。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "CoreWeave",
+      "ticker": "CRWV",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將其作為先銷售給算力業者再出租的情境對照。",
+      "stance": "neutral",
+      "confidence": 0.94
+    },
+    {
+      "name": "博通",
+      "ticker": "AVGO",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為財報符合或優於個人預期，但公布後的股價反彈未延續。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "Meta",
+      "ticker": "META",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人肯定 Muse 的社群整合與部分助理功能，同時對資料授權與品牌大量使用自動回覆有所保留。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "雲端服務供應商（CSP）",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人轉述部分零件需求預估下修、機櫃預估暫未同步調整的供應鏈觀察。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "元大台灣50",
+      "ticker": "0050",
+      "market": "TW",
+      "entity_type": "etf",
+      "mention_context": "主持人在問答中把它列為定期定額追蹤大盤的選項。",
+      "stance": "positive",
+      "confidence": 0.96
+    },
+    {
+      "name": "Vanguard 全球股票 ETF",
+      "ticker": "VT",
+      "market": "US",
+      "entity_type": "etf",
+      "mention_context": "主持人將其與 0050 並列，認為可作為定期定額的核心選項。",
+      "stance": "positive",
+      "confidence": 0.96
+    }
+  ],
+  "topics": [
+    {
+      "topic": "新興雲端業者融資與資料中心資產",
+      "summary": "節目以 Nscale 融資消息討論兩種可能情境，一是利差擴大使更多專案延後，二是資本充裕的業者接手既有案場。土地、電力與許可會影響資產能否繼續開發。"
+    },
+    {
+      "topic": "機櫃規劃與零件下修",
+      "summary": "主持人轉述部分雲端客戶未同步調降機櫃預估，部分零件採購數字已下修，可能涉及減少重複下單或調整備料。他未觀察到晶片、先進封裝與載板出現同等幅度的調整。"
+    },
+    {
+      "topic": "算力品質與價格分化",
+      "summary": "主持人轉述高效互聯的大型叢集與較小型叢集的價格走勢可能不同，並用來討論算力供給能否被其他業者吸收。"
+    },
+    {
+      "topic": "輝達租賃構想與財務影響",
+      "summary": "節目討論某些東南亞業務可能改為出租，重點包括營運主體、設備由誰持有、租賃收入與現金回收，方案仍待確認。"
+    },
+    {
+      "topic": "盤勢、流動性與部位管理",
+      "summary": "主持人把季線下方及反彈受阻視為當時的風險背景，並以博通財報後的走勢討論財報表現與短期股價可能不同步。"
+    },
+    {
+      "topic": "AI 助理的使用價值與授權",
+      "summary": "主持人比較助理工具在社群和日常事務上的便利性，並重視最小權限和由人審閱有外部影響的操作。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人轉述 Nscale 專案融資可能受阻的消息，並指出市場迅速反映到資料中心設備供應商。他提出案場可能被其他業者接手的情境。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "資產轉手仍需確認用電、土地與許可條件，以及原採購合約能否移轉。即使專案延續，零件商也可能面臨交付時點或採購條件改變。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人轉述，高速互聯的大型算力叢集仍有漲價案例，部分互聯規格較低的叢集已降價。這是節目引述的市場觀察。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人轉述部分 CSP 機櫃數預估維持，部分零件預估下修。他把先前多備料及重複下單列為可能解釋。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "驗證零件下修的範圍，可逐期比對機櫃交付量、單櫃用料、採購交期及庫存。零件採購減少可能先影響報價與營運資金，是否擴及整體建置仍需看後續交付。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人認為博通財報符合或超過他的預期，但股價反彈未能維持。他也把聯準會準備金管理購債視為當時要觀察的流動性因素。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "若租賃構想落地，可先確認哪個主體持有設備，再比較利用率、折舊、收入認列時點與現金回收期，才能和原先硬體銷售模式作對照。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-13T06:45:44.177Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}

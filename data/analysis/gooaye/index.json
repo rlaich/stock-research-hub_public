@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "analysis_count": 69,
+  "analysis_count": 70,
   "episodes": [
+    {
+      "episode": 722,
+      "date": "2026-12-12",
+      "title": "2026-12-12-股癌-EP722-逐字稿",
+      "path": "data/analysis/gooaye/EP722.json",
+      "relevance": "high",
+      "source_scope": "full_transcript",
+      "review_status": "unreviewed",
+      "generated_at": "2026-12-13T06:45:44.177Z"
+    },
     {
       "episode": 721,
       "date": "2026-12-09",
