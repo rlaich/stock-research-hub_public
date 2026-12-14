@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 652,
+    "date": "2026-04-11",
+    "title": "2026-04-11-股癌-EP652-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbf16fd89780001f9236c",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 4 月上旬台美股反彈，討論代理式 AI 帶動伺服器 CPU 需求的條件，以及 Anthropic 新模型有限開放與軟體股情緒。主持人也追蹤被動元件交期與報價、光通訊業者利用既有 SMT 產線委外的可能性。問答涵蓋動能、基本面與集中部位的流動性。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "亞馬遜",
+      "ticker": "AMZN",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人援引 AWS 對 Graviton 算力需求的說法，將自研伺服器 CPU 與供應鏈列為觀察重點。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "輝達",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以輝達投資 SiFive 討論客製 CPU 的發展。主持人也表示當時會觀察輝達股價能否重新突破。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "SiFive",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以其 RISC-V 業務討論客製處理器的設計選項。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為通用伺服器 CPU 供不應求可能帶來機會，並討論企業端產能配置對消費端的影響。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "超微",
+      "ticker": "AMD",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人把超微列為雲端客戶尋找替代 CPU 供給時可能受惠的廠商。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "Anthropic",
+      "ticker": null,
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人肯定其企業應用，並將 Mithos 的有限開放與算力供給連在一起討論。兩者的因果關係是主持人的推測。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "CrowdStrike",
+      "ticker": "CRWD",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以其為例，討論模型發布消息對資安與軟體股情緒的影響。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "國巨",
+      "ticker": null,
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人關注法說會能否印證電容交期與報價的產業觀察。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人把晶圓代工與後段封裝列為伺服器 CPU、GPU 和 ASIC 需求可能共同帶動的環節。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "邁威爾科技",
+      "ticker": "MRVL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將其列為當時資金輪動的例子，與 CPU 及高速傳輸族群一併觀察。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "特斯拉",
+      "ticker": "TSLA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人提到股價走勢偏弱，並討論 Robotaxi 的投入成本與收益時間可能錯開。",
+      "stance": "mixed",
+      "confidence": 0.95
+    }
+  ],
+  "topics": [
+    {
+      "topic": "伺服器 CPU 與代理式 AI",
+      "summary": "節目從工作排程、客製處理器與 AWS 的 Graviton 需求討論 CPU 在 AI 基礎建設中的角色，並區分伺服器與消費級市場的機會。"
+    },
+    {
+      "topic": "模型推出、算力與軟體股",
+      "summary": "主持人討論 Anthropic 限定夥伴試用新模型，以及消息對軟體和資安股情緒的影響。他提出算力供應也是可能限制，節目並未證實。"
+    },
+    {
+      "topic": "被動元件的交期與產品分化",
+      "summary": "節目追蹤鉭質和聚合物鋁電容的供給、高階 MLCC 的緊張程度，以及國巨法說能否確認調價與需求。"
+    },
+    {
+      "topic": "光通訊外包與既有 SMT 產能",
+      "summary": "主持人轉述部分光通訊客戶可能在既有製造商的場地導入設備，再由對方負責生產。他也提醒驗證失敗、訂單撤回與代工毛利偏低的風險。"
+    },
+    {
+      "topic": "資金輪動與部位流動性",
+      "summary": "節目比較台美股反彈與類股輪動。問答延伸至基本面和動能訊號的搭配，以及集中部位碰到盤中轉弱時的出場難度。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人稱台股當時已創新高，美股雖回到季線附近，仍須觀察消息衝擊後的回檔能否守住，以及領漲族群能否擴大。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人引述 AWS 管理層提及客戶想包下 Graviton 算力，而 AWS 自身也有大量需求。他據此看好伺服器 CPU 與客製 CPU，對消費端外溢較審慎。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "檢驗 CPU 需求可同時追蹤雲端容量、伺服器出貨、CPU 交期及供應商產能分配。企業端需求轉強後，消費端價格仍取決於能否共用產能及終端需求。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人認為 Mithos 的有限開放可能也受到算力供給限制，並觀察到消息公布期間部分軟體與資安股轉弱。限量開放的原因及股價變動的歸因仍有待查證。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人轉述，鉭質和聚合物鋁電容供給吃緊，高階 MLCC 也接近緊張水準。他將後續法說內容、交期及漲價視為觀察線索。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "評估被動元件缺貨可按規格追蹤成交價、交期和產能利用率。若緊張集中於少數高規格產品，整體產業獲利改善的幅度仍須查核。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人稱已觀察到數家廠商可能利用原有 SMT 場地與人力承接光通訊委外生產，並指出代工收入能否落地仍要經過驗證與後續放量。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "評估委外生產對供應商的貢獻，可分開確認設備歸屬、產線驗收、出貨量、代工費及客戶集中度。產線變忙與每股盈餘改善的幅度可能不同。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-14T06:09:03.643Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}

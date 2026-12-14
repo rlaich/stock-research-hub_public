@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "analysis_count": 70,
+  "analysis_count": 71,
   "episodes": [
     {
       "episode": 722,
@@ -701,6 +701,16 @@
       "source_scope": "full_transcript",
       "review_status": "unreviewed",
       "generated_at": "2026-12-12T06:57:35.987Z"
+    },
+    {
+      "episode": 652,
+      "date": "2026-04-11",
+      "title": "2026-04-11-股癌-EP652-逐字稿",
+      "path": "data/analysis/gooaye/EP652.json",
+      "relevance": "high",
+      "source_scope": "full_transcript",
+      "review_status": "unreviewed",
+      "generated_at": "2026-12-14T06:09:03.643Z"
     }
   ]
 }
