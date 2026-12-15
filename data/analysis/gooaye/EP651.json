@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 651,
+    "date": "2026-04-08",
+    "title": "2026-04-08-股癌-EP651-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbeecfd89780001f91d67",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 4 月上旬台美股反彈，討論季線與油價如何影響對修正的判斷。主持人分析 Terafab 對特斯拉及合作廠商的不同影響、記憶體漲價下的手機品牌競爭，以及代理式 AI 對通用與客製 CPU 的需求。問答也涵蓋槓桿管理、題材歸因與光通訊供應鏈分工。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為參與 Terafab 可能帶來技術服務或封裝合作，並將 EMIB 與後續代工需求列為觀察項目。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "三星電子",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人把三星列為可能參與 Terafab 的業者，也討論其記憶體取得能力可能緩和手機供應壓力。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "特斯拉",
+      "ticker": "TSLA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為引入合作夥伴有助於專案推進，仍關注自建晶圓製造、封裝及光罩的前期成本與良率。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "蘋果",
+      "ticker": "AAPL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人認為蘋果可能吸收一部分記憶體漲價，以產品規格和售價策略爭取市占，短期毛利可能承壓。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "超微",
+      "ticker": "AMD",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人轉述伺服器 CPU 出現供給缺口，同時下修自己先前對 AMD 漲價幅度的猜測。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "Alphabet",
+      "ticker": "GOOGL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "Google Axion 被列為雲端業者自研 CPU 的例子，與 AWS Graviton 及微軟 Cobalt 一起討論。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "亞馬遜",
+      "ticker": "AMZN",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以 AWS Graviton 說明客製 CPU 也是雲端業者擴充算力的一環。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "微軟",
+      "ticker": "MSFT",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "節目以 Cobalt 為例，討論雲端業者的資料中心 CPU 與加速器投資。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "中探針",
+      "ticker": "6217",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以彈簧探針與伺服器接頭端子的兩種市場說法，說明股價走強可能同時吸引不同題材的買盤。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "邁威爾科技",
+      "ticker": "MRVL",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人將其相對強勢列為資金輪動線索，並提到市場可能關注客製 ASIC 設計。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "富邦台50",
+      "ticker": "006208",
+      "market": "TW",
+      "entity_type": "etf",
+      "mention_context": "節目在談及球隊活動時提到其追蹤台灣 50 指數。",
+      "stance": "positive",
+      "confidence": 0.95
+    }
+  ],
+  "topics": [
+    {
+      "topic": "台美股反彈與油價",
+      "summary": "主持人比較台股修正後走強與美股回到季線附近的情況，並以後續回測和油價作為判斷反彈能否延續的條件。"
+    },
+    {
+      "topic": "Terafab 的資本支出與供應商機會",
+      "summary": "主持人認為自建製造對特斯拉有成本及良率挑戰，合作供應商則可能取得技術服務、製造或封裝收入。"
+    },
+    {
+      "topic": "記憶體成本與手機市占",
+      "summary": "節目討論記憶體成本上升時，各手機品牌在採購、定價與毛利之間的取捨，以及部分平價手機供應鏈可能面臨的訂單調整。"
+    },
+    {
+      "topic": "代理式 AI、CPU 與被動元件",
+      "summary": "節目比較通用與雲端自研 CPU，並追蹤記憶體、鉭電容和鋁電容的供應。主持人提醒，台系供應商往往同時服務 CPU 與其他運算平台。"
+    },
+    {
+      "topic": "槓桿與題材驗證",
+      "summary": "問答討論波動率上升時的追繳風險，以及個股上漲同時出現多種題材敘事時，可如何搭配基本面與價格訊號。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人描述美股強勢反彈越過季線，仍以後續能否守穩、原油是否再快速上漲，作為評估修正是否告一段落的條件。",
+      "time_sensitivity": "days",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為 Terafab 可能為英特爾和三星帶來合作機會，特斯拉則仍須承擔設備投入及良率爬升的成本。節目未確定製程節點或合作收入。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "判斷 Terafab 的財務影響，可分開核對設備投資、技術服務、外包與試產里程碑。若專案縮小，自建方的支出與供應商的潛在收入都可能下降。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人轉述部分手機品牌下修訂單的產業消息，並認為蘋果可能接受部分記憶體成本上升，以維持價格競爭力並爭取市占。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "檢驗手機市占情境時，可比較各價格帶實際銷量、通路庫存及單機毛利。若整體市場下滑，市占上升仍可能與出貨量下滑同時發生。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人轉述產業人士觀察到 CPU 供給缺口，但實際漲價幅度低於他先前猜測。他也將雲端業者自研 CPU 與通用 CPU 都列入後續觀察。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人稱記憶體以及鉭電容、鋁電容供給仍偏緊，同時觀察記憶體相關股票已出現盤整。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "股價反映的題材可同時來自不同買方。若要將漲勢歸因到單一零件，仍需觀察設計導入、訂單、出貨與客戶驗收等可獨立比對的證據。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "評估槓桿部位時，可把指數波動、個股相對弱勢與追繳條件放在同一個壓力情境下檢視，因為個股回檔可能在大盤穩定時發生。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-15T06:45:58.785Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
