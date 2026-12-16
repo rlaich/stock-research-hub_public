@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 650,
+    "date": "2026-04-04",
+    "title": "2026-04-04-股癌-EP650-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbec1fd89780001f91737",
+    "content_stored": false
+  },
+  "analysis": {
+    "summary": "本集回顧 2026 年 4 月上旬股市波動與油價風險。主持人討論代理式 AI 如何增加 CPU 工作負載，並觀察 x86、Arm 與先進封裝的供需。他也分析鋁價可能如何傳導至被動元件，以及替代設計可能如何限制缺貨的持續時間。問答涵蓋供應商營收貢獻的判讀與個股買進理由。",
+    "relevance": "high"
+  },
+  "entities": [
+    {
+      "name": "超微",
+      "ticker": "AMD",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人視為伺服器 CPU 需求成長的候選受惠者，並關注 x86 市占變化。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "英特爾",
+      "ticker": "INTC",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人引述管理層對伺服器 CPU 產能吃緊的說法，認為即使面臨市占競爭，也可能受惠於整體需求成長。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "Arm",
+      "ticker": "ARM",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以多家雲端業者自研的 Arm 架構 CPU 舉例，並對如何估值保留判斷。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "輝達",
+      "ticker": "NVDA",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以其展示的 CPU 機櫃和 Grace 處理器討論 CPU 與 GPU 的互補需求。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "嘉澤",
+      "ticker": "3533",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人將其視為台股中與 CPU 插槽關聯較高的例子。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "台積電",
+      "ticker": "2330",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人關注晶圓與 CoWoS 產能是否限制部分 AI 晶片平台放量。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "三星電機",
+      "ticker": null,
+      "market": "OTHER",
+      "entity_type": "company",
+      "mention_context": "主持人轉述以 MLCC 搭配 TLVR 電感，取代部分鋁電容或鉭電容應用的可能方案。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "鋁",
+      "ticker": null,
+      "market": null,
+      "entity_type": "commodity",
+      "mention_context": "主持人討論供給擾動對鋁價與鋁箔成本的可能影響，也指出事件緩和可能使漲勢回落。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "元太",
+      "ticker": "8069",
+      "market": "TW",
+      "entity_type": "company",
+      "mention_context": "主持人以電子紙問答說明，應先回查原始買進理由與催化條件，再評估價格下跌的意義。",
+      "stance": "neutral",
+      "confidence": 0.95
+    }
+  ],
+  "topics": [
+    {
+      "topic": "地緣風險、油價與部位調整",
+      "summary": "主持人將當時的市場波動視為多頭修正，並把股市持續破底和油價再創高列為可能改變判斷的條件。"
+    },
+    {
+      "topic": "代理式 AI 與 CPU 需求",
+      "summary": "節目討論工具呼叫、資料輸入輸出及工作排程可能增加 CPU 負載，並比較 x86、Arm 架構和雲端自研處理器。"
+    },
+    {
+      "topic": "鋁價傳導與電容替代",
+      "summary": "節目討論鋁價上揚可能如何傳導至鋁箔和電容報價，也轉述部分應用可能採用 MLCC 搭配 TLVR 電感。"
+    },
+    {
+      "topic": "供應鏈研究與持倉理由",
+      "summary": "問答比較題材、價值和動能的進出場條件，並以終端產品、零組件訂單及供應商營收比重說明如何評估受惠程度。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人表示若油價持續上行且股市再破底，將重新評估原先的多頭修正判斷，並留意能源成本升高是否影響訂單。",
+      "time_sensitivity": "days",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人援引企業管理層及研究討論，認為代理式工作流程可能增加 CPU 的排程與資料處理負載。節目列舉的延遲占比來自特定工作負載。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "要把 CPU 工作負載增加轉成供應商營收估算，可進一步查核每種平台的 CPU 配置、機櫃交付量及各架構的採用比例。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "主持人將鋁供給擾動列為可能推升鋁價、鋁箔和鋁電容報價的因素。產業交流也讓他注意到部分應用可能有替代設計。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "可分別追蹤鋁箔實際成交價、電容交期與替代設計的客戶驗證。原料漲價能否提高元件商毛利，仍取決於成本轉嫁幅度及訂單組合。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "供應鏈題材可用終端出貨、單機用量、供貨份額和客戶驗收回推營收貢獻，再和供應商原有營收規模比較。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-16T06:36:57.946Z",
+    "generator": "ChatGPT Work / scheduled single-episode run / repository Vocus HTTPS extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
