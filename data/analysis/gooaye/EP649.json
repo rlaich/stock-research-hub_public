@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 649,
+    "date": "2026-04-01",
+    "title": "2026-04-01-股癌-EP649-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbe97fd89780001f91077",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "主持人認為，錄製當時台股回測均線後的反彈強於美股，高檔油價與 VIX 仍使他對槓桿保持謹慎。產業部分，他將 NVIDIA 投資 Marvell 並推進 NVLink Fusion，解讀為 NVIDIA 爭取客製 AI 晶片周邊的互連、CPU 和網通需求，可能與 Broadcom 形成更直接的競爭。問答另外討論 Astera Labs 與 Marvell 在 CXL 記憶體使用情境的分工，以及聯發科在 Google TPU 路線圖中的可能機會。分析推論上，合作公告之後，客戶採用、量產時程和收入認列是三項獨立的驗證線索。"
+  },
+  "entities": [
+    {
+      "name": "NVIDIA",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人認為 NVLink Fusion 讓 NVIDIA 有機會在採用第三方客製加速器的資料中心銷售互連、CPU、網卡、DPU 和交換器。他同時提醒，財務投資的規模與長期戰略承諾需要各自評估。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "Marvell",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人轉述 NVIDIA 投資 20 億美元並深化 NVLink Fusion 合作，提到自己原先看重 Google 晶片專案參與和交換器前景，對公告能否迅速轉化為股東收益仍持保留態度。",
+      "stance": "mixed",
+      "confidence": 0.97
+    },
+    {
+      "name": "Broadcom",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人推測 NVIDIA 拉攏多家 ASIC 設計夥伴的主要競爭對手是 Broadcom，並指出 AI 基礎建設市場擴大仍可能支持 Broadcom 業務成長。",
+      "stance": "mixed",
+      "confidence": 0.96
+    },
+    {
+      "name": "聯發科",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人提到聯發科參與 NVLink Fusion 生態系，並認為後續仍有 Google TPU 機會。他指出手機、電視與網通業務表現可能壓抑市場評價，對 TPU 專案代號和歸屬也有保留。",
+      "stance": "mixed",
+      "confidence": 0.95
+    },
+    {
+      "name": "世芯（Alchip）",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人將世芯列為 NVLink Fusion 生態系的 ASIC 設計夥伴之一。",
+      "stance": "neutral",
+      "confidence": 0.94
+    },
+    {
+      "name": "Google",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人以 Google 的客製 TPU 作為雲端服務商分散算力配置的案例。談及後續路線圖時，他修正了先前對兩個專案代號的理解，部分歸屬仍有待確認。",
+      "stance": "neutral",
+      "confidence": 0.95
+    },
+    {
+      "name": "Astera Labs",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人認為 Leo 與 Marvell 的方案可在不同系統層級共存，並點出主機端 CXL 記憶體池化，尤其是跨虛擬機的使用情境。他認為這次結盟對 Astera Labs 在混合型資料中心的需求影響有限。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "VIX",
+      "ticker": "VIX",
+      "market": "US",
+      "entity_type": "index",
+      "mention_context": "主持人以 VIX 處於高檔作為衡量波動風險的指標，並與近月及遠月油價一併觀察。",
+      "stance": "neutral",
+      "confidence": 0.98
+    },
+    {
+      "name": "原油",
+      "ticker": null,
+      "market": null,
+      "entity_type": "commodity",
+      "mention_context": "主持人觀察到錄製當時近月與遠月油價維持高檔，將油價是否再創高視為評估地緣風險及市場反彈的條件。",
+      "stance": "neutral",
+      "confidence": 0.98
+    },
+    {
+      "name": "先進封裝玻璃題材",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人以訪查心得估計，相關應用距放量約一年半到兩年，設備拉貨與營收認列也可能相隔數月。",
+      "stance": "mixed",
+      "confidence": 0.91
+    }
+  ],
+  "topics": [
+    {
+      "topic": "台股與美股反彈、油價及籌碼",
+      "summary": "主持人以台股回測均線後的走勢、反彈中的類股強弱和融資變化，判斷台股相對強勢。他對美股先採跌深反彈的解讀，並把近月及遠月油價、VIX 和地緣事件是否升級列為當時的觀察項目。"
+    },
+    {
+      "topic": "NVLink Fusion 與客製 ASIC 周邊",
+      "summary": "主持人認為雲端業者在採用 GPU 的同時也推進自研 ASIC。NVIDIA 可讓第三方加速器整合 NVLink Fusion 晶粒，並爭取 Vera CPU、ConnectX 網卡、BlueField DPU、交換器和光互連的商機。主持人將 Marvell、聯發科和世芯視為可能擴大整合範圍的夥伴，並推測此舉會與 Broadcom 的部分產品線競爭。"
+    },
+    {
+      "topic": "CXL 記憶體擴充與池化",
+      "summary": "問答區分 GPU 推論的 KV cache 記憶體擴充、跨虛擬機的記憶體池化，以及機架內的跨裝置記憶體一致性。主持人以 Astera Labs Leo 與 Marvell Structera 說明主機端和加速器端需求可以並存，長期的機架級 CXL 網路仍有多家供應商參與的空間。"
+    },
+    {
+      "topic": "玻璃應用與 TPU 路線圖",
+      "summary": "主持人估計玻璃相關應用放量仍需約一年半到兩年，也指出股價可提前反映題材。他認為聯發科仍可能參與後續 TPU 專案，節目談到的專案代號與供應商歸屬帶有不確定性。"
+    },
+    {
+      "topic": "高波動下的部位管理",
+      "summary": "主持人回顧台股部位偏高時在下跌及反彈期間分批調整，並說明自己因油價和波動率偏高而暫時維持現股。他在問答中提到交易紀錄可用來回看當時的判斷和情緒。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人將台股後續能否續創高和各族群反彈幅度，視為判斷多頭回檔與類股輪動的線索，並指出當時融資已下降，但未觀察到廣泛的強制平倉。",
+      "time_sensitivity": "days",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為中東情勢若未再升級，市場可能逐步消化既有風險。他以油價是否突破前高和 VIX 是否回落，評估高波動會否延續。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為 NVIDIA 即使沒有供應客戶的加速器本體，仍能透過互連、運算周邊與網路元件參與資料中心建置。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜評估合作對 Marvell 或 Broadcom 的財務意義，可分別追蹤客戶採用、相容元件的實際出貨，以及整體市場擴張對各供應商營收的影響。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜檢視 CXL 供應商的競爭重疊時，可按記憶體擴充、跨虛擬機池化與機架內一致性三種需求，觀察各平台的實際採用。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜玻璃設備的拉貨、驗收與收入認列可能落在不同期間，因此短期股價表現對辨識技術量產時點的幫助有限。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-18T06:03:47Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
