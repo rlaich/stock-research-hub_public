@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 648,
+    "date": "2026-03-28",
+    "title": "2026-03-28-股癌-EP648-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbe6cfd89780001f90ad6",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "主持人以錄製前的 Nasdaq 期貨與台指期夜盤跌幅討論美股破低、台股部位偏高及保留流動性的考量。產業部分，他從 Siri 可能整合第三方模型的報導出發，推測 Apple 可憑裝置與使用者入口取得分潤，並討論雲端業者的 AI 資本支出與現金流。先進封裝部分，他將玻璃載體、玻璃核心基板與玻璃中介層分開看待，估計玻璃核心基板和玻璃通孔最快在 2027 年中至 2028 年開始放量。問答中，他認為 Google 的 KV 快取壓縮可節省單次推論的記憶體用量，但整體需求仍取決於推論使用量與記憶體層級。"
+  },
+  "entities": [
+    {
+      "name": "Apple",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人看好中低價裝置擴大使用者基礎。他轉述 Siri 可能接入更多第三方模型的媒體報導，並將反向收取通路分潤視為可能情境。他也提到 Apple 仍有推進伺服器計畫。",
+      "stance": "positive",
+      "confidence": 0.97
+    },
+    {
+      "name": "Google",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人提到 Google 涉及 Apple 的模型合作、TPU 的先進封裝，以及推論用 KV 快取壓縮。節目對 TPU 封裝的供應鏈看法屬當時觀察。",
+      "stance": "neutral",
+      "confidence": 0.96
+    },
+    {
+      "name": "Intel",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人指出 Intel 較早和台系夥伴開發玻璃封裝，並以玻璃核心基板搭配 EMIB 的展示為例，認為其可能先於部分同業採用。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "Broadcom",
+      "ticker": "AVGO",
+      "market": "US",
+      "entity_type": "company",
+      "mention_context": "主持人以 Broadcom 與 TOPPAN 在新加坡的合作產線及 Tomahawk 玻璃測試為封裝線索。他認為測試中的較早代產品仍可能採用既有材料，較晚一代的玻璃導入屬供應鏈推測。同期他也指出 AVGO 股價跌破整理區。",
+      "stance": "mixed",
+      "confidence": 0.96
+    },
+    {
+      "name": "台積電",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人區分 CoWoS 使用玻璃載體與未來採用玻璃中介層的可能性。他把台積電何時擴大採用玻璃列為題材能否規模化的觀察點。",
+      "stance": "neutral",
+      "confidence": 0.94
+    },
+    {
+      "name": "Marvell",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人表示錄製當時增加 Marvell 部位，理由是相對強勢的股價型態和他對後續產業進展的觀察。他提到先前兩次嘗試均未成功。",
+      "stance": "positive",
+      "confidence": 0.95
+    },
+    {
+      "name": "NVIDIA",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人將 NVIDIA 列入當時股價跌破整理區的公司，也在問答中用單一部位的大幅獲利說明可重複的投資成果需要更長期的觀察。",
+      "stance": "mixed",
+      "confidence": 0.94
+    },
+    {
+      "name": "玻璃核心基板與玻璃通孔",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人看好大尺寸先進封裝對玻璃的長期需求，並將成本、良率、設計驗證和量產時程列為導入限制。",
+      "stance": "mixed",
+      "confidence": 0.98
+    },
+    {
+      "name": "AI 推論記憶體",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人認為 KV 快取壓縮的影響會因 HBM、伺服器 DRAM 與較冷的儲存層級而異，推論量成長也可能抵銷單位用量下降。他另提到相關股票先前已大漲，價格仍容易受消息影響。",
+      "stance": "mixed",
+      "confidence": 0.96
+    },
+    {
+      "name": "Tesla",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人認為 Optimus 目前可能增加財務負擔，若後續能量產並透過垂直整合降低成本，才有機會改善毛利。",
+      "stance": "mixed",
+      "confidence": 0.92
+    }
+  ],
+  "topics": [
+    {
+      "topic": "台美股波動與現金水位",
+      "summary": "主持人以 Nasdaq 期貨約跌 2.3%、台指期夜盤約跌 2.66% 為當時背景，提醒以百分比衡量高指數水位的波動。他描述自己在美股降低較弱部位、於急跌時小量買進，並觀察反彈力道。台股部位則因持續加碼強勢個股而偏高。"
+    },
+    {
+      "topic": "Siri、裝置通路與 AI 資本支出",
+      "summary": "主持人由第三方模型可能接入 Siri 的報導，推演 Apple 有機會透過裝置與介面取得分潤。他也以 Apple 相對節制的資本支出，對照市場對大型雲端業者投資回報與現金流的疑慮。"
+    },
+    {
+      "topic": "玻璃封裝的應用順序",
+      "summary": "節目區分較早使用的玻璃載體、預估 2027 年中至 2028 年起量的玻璃核心基板與玻璃通孔，以及主持人估計更可能落在 2029 至 2030 年後的玻璃中介層。Intel 的 EMIB 展示與 Broadcom 的交換器測試是節目舉的早期線索。"
+    },
+    {
+      "topic": "KV 快取壓縮與記憶體需求",
+      "summary": "主持人認為快取壓縮對不同記憶體與儲存層的影響有別。他把單次推論占用下降與整體使用量可能增加分開討論，也區分供應商的產業需求和短期股價反應。"
+    },
+    {
+      "topic": "Optimus 開發投入與財務回收",
+      "summary": "主持人在問答中以 Meta 過去投入元宇宙的情境類比 Tesla 的轉型支出，將 Optimus 的現期負擔與遠期成本、毛利改善的可能性分開評估。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人把反彈強弱及高低點是否持續下移視為觀察美股風險的條件，並指出美股若全面破低，亞洲股市也可能承壓。",
+      "time_sensitivity": "days",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人估計玻璃核心基板與玻璃通孔可能在 2027 年中至 2028 年開始放量，並預期較大的出貨規模更接近 2028 年。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為模型效率改善可降低單位資源成本，進而擴大採用。他對記憶體股的當時價格仍持保留態度。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜衡量 Siri 開放外部模型的經濟效益，可追蹤模型選擇權、預設入口、實際結算條款與 Apple 自建算力支出。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜玻璃封裝的樣品展示、交換器測試與量產認證各自提供不同等級的證據。設備訂單或股價走勢可與客戶採用、基板良率和單位成本交叉核對。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜評估快取壓縮對供應商的影響，需要一併考慮推論請求量、上下文長度、單次請求的記憶體用量，以及流量在 HBM、DRAM 和儲存間的分配。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-19T06:50:46Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
