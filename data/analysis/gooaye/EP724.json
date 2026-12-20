@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 724,
+    "date": "2026-12-19",
+    "title": "2026-12-19-股癌-EP724-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6b26440afd897800018f2c13",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "主持人在年終回顧中指出，2026 年台股即使經歷年中與年底前的回檔，衛星、光通訊、元件及資安等題材仍快速輪動。他認為部分資金已轉向能把 AI 應用變成收入或節省成本的企業，既有設備供應商的機會則取決於實際用量、滲透率與估值。節目也討論伺服器出口審查可能帶來的營運摩擦、企業資安平台整合，以及後量子密碼遷移可能帶動部分舊設備汰換。問答將機器人與 AI 新藥開發列為仍需驗證商業化進展的題材。"
+  },
+  "entities": [
+    {
+      "name": "Broadcom",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人以自己的博通持倉說明美股部位自七月高點後的表現較弱，並表示拉長到全年，整體美股操作仍令他滿意。",
+      "stance": "mixed",
+      "confidence": 0.92
+    },
+    {
+      "name": "台積電",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人以 2022 年修正及後續的獲利預期調降為回顧案例，說明估值收縮可能放大股價跌幅，並討論日後基本面與價格修復的可能性。",
+      "stance": "neutral",
+      "confidence": 0.96
+    },
+    {
+      "name": "Fortinet",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人以 Fortinet 為例，認為資安供應商有意整合網路、端點及雲端服務，以滿足企業採購整套方案的需求。",
+      "stance": "positive",
+      "confidence": 0.94
+    },
+    {
+      "name": "Cloudflare",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人將 Cloudflare 列為企業零信任需求可能關注的供應商。",
+      "stance": "neutral",
+      "confidence": 0.93
+    },
+    {
+      "name": "Zscaler",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人提到 Zscaler 的零信任業務。他對產業整合的討論提供的是市場觀察。",
+      "stance": "neutral",
+      "confidence": 0.93
+    },
+    {
+      "name": "Palo Alto Networks",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人把 Palo Alto Networks 放在企業身分、憑證及設備驗證需求的討論脈絡。",
+      "stance": "neutral",
+      "confidence": 0.91
+    },
+    {
+      "name": "Wiz",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人援引 Wiz 作為雲端監控與異常偵測的例子，說明這類服務可支援企業內控。",
+      "stance": "neutral",
+      "confidence": 0.94
+    },
+    {
+      "name": "JPMorgan Chase",
+      "ticker": null,
+      "market": null,
+      "entity_type": "company",
+      "mention_context": "主持人轉述媒體對 JPMorgan Chase 可能提前導入後量子密碼的報導，將個別機構的時程視為產業觀察線索。",
+      "stance": "neutral",
+      "confidence": 0.91
+    },
+    {
+      "name": "衛星運算",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人區分年初衛星題材和年底較聚焦的衛星運算，並將後者列為下一年度仍可能發展的方向。",
+      "stance": "positive",
+      "confidence": 0.94
+    },
+    {
+      "name": "機器人",
+      "ticker": null,
+      "market": null,
+      "entity_type": "industry",
+      "mention_context": "主持人觀察到部分台股機器人標的在盤面轉弱時走強，但對量產距離、估值提前反映及中國供應商競爭持保留態度。",
+      "stance": "mixed",
+      "confidence": 0.95
+    }
+  ],
+  "topics": [
+    {
+      "topic": "年終回顧與 AI 資金輪動",
+      "summary": "主持人認為台股全年題材反應迅速，功率及被動元件的部分行情較短。他觀察資金開始重估軟體與資安等 AI 應用，並以實際需求增加、預收款和訂單能見度，評估部分經過修正的設備股。"
+    },
+    {
+      "topic": "伺服器出口審查與供應鏈",
+      "summary": "主持人由美國國會聽證和實體清單消息談出口審查，認為核查擴大可能影響台灣供應商的出貨、營運和市場評價，相關公司的具體情況仍待正式回應。"
+    },
+    {
+      "topic": "資安平台整合與內控",
+      "summary": "主持人從企業資安事件談到受管端點、零信任、憑證管理、獨立上線審批及雲端監控，認為企業可能增加整合平台支出。他也提到整套採購可能涵蓋客戶暫時用不到的模組。"
+    },
+    {
+      "topic": "後量子密碼遷移與設備汰換",
+      "summary": "主持人轉述個別金融機構可能提前導入後量子密碼的報導，並推測仍可更新的設備可先從軟體著手，無法支援更新的老舊端點與一般網通設備才可能有汰換需求。"
+    },
+    {
+      "topic": "AI 應用的商業化與實體限制",
+      "summary": "問答討論軟體收入、遊戲開發成本、資安、機器人與新藥研發。主持人認同部分應用值得追蹤，也提醒產品打樣、可靠度、量產和商業化仍需要各產業的實證。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人表示，他對下一年度重現全面性硬體漲勢較保守，但 AI 若帶來新的需求，既有設備仍可能重新拉貨。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為，即使供應鏈查核最終未發現違規，調查期間仍可能造成營運及股價波動。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為機器人題材可能早於量產數年反映，並把中國供應商競爭與美國政策動向列為變數。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜衡量 AI 應用的商業成果，可追蹤新增收入、客戶續約及可衡量的成本節省。設備端可用訂單取消條款、預收款與實際用量檢驗需求韌性。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜資安平台採購的成長可分別以模組實際啟用率、續約與新增收入驗證。估計後量子密碼遷移的硬體影響時，可先區分軟體可更新的設備與已到支援期限的設備。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜評估機器人題材時，可分開追蹤付費試點、可靠度驗證與量產訂單，辨識市場定價與可交付成果的時差。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-20T06:08:44Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
