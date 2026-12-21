@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 647,
+    "date": "2026-03-25",
+    "title": "2026-03-25-股癌-EP647-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbe42fd89780001f904e4",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "主持人以台、美股研究和量化交易為例，區分 AI 帶來的研究與開發效率，以及較難歸因的投資績效。他由節目所述的 Sora 喊停消息討論影音生成的成本、授權與儲存需求，並將 Terafab 視為垂直整合構想，認為建廠支出與量產良率是兩道不同的門檻。市場部分，他將中東消息推動的反彈視為區間震盪的一部分，並關注光通訊與共同封裝光學（CPO）的相對強勢。問答則討論 AI 代理工具的收費模式與處置股的流動性。"
+  },
+  "entities": [
+    {
+      "name": "OpenAI",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.96,
+      "mention_context": "主持人由 Sora 喊停消息推測 OpenAI 可能將資源轉往程式開發與工作流程整合等較容易創造收入的用途。"
+    },
+    {
+      "name": "Anthropic",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.94,
+      "mention_context": "主持人以 Claude 說明程式開發及工作流程的 AI 商業化，也提到個人使用模型與資料連接工具的研究經驗。"
+    },
+    {
+      "name": "快手",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.89,
+      "mention_context": "主持人以快手等中國平台持續投入文字生成影片為例，認為單一產品退場對整體影音與儲存需求的解釋有限。"
+    },
+    {
+      "name": "Tesla",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.97,
+      "mention_context": "主持人認為 Terafab 若由相關企業出資，短期可能增加資本負擔，量產或成本效益則需更長時間驗證。"
+    },
+    {
+      "name": "SpaceX",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.91,
+      "mention_context": "主持人在問答談及其當時對未來上市的興趣，同時將 Terafab 的資金支出與執行風險列為顧慮。"
+    },
+    {
+      "name": "三星電子",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.9,
+      "mention_context": "主持人推測三星在代工價格及合作條件上較有彈性，並將三星列入可能參與 Terafab 相關供應鏈的觀察對象。"
+    },
+    {
+      "name": "台積電",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.93,
+      "mention_context": "主持人以成熟晶圓代工業者的製程驗證與良率爬升為對照，說明即使假設有技術移轉，先進製程仍難在短期內達到穩定量產。"
+    },
+    {
+      "name": "光通訊與共同封裝光學",
+      "entity_type": "industry",
+      "stance": "positive",
+      "confidence": 0.97,
+      "mention_context": "主持人表示當時提高光通訊配置，並特別關注 CPO 設備、建置需求及產能能否跟上推論應用。"
+    },
+    {
+      "name": "Cloudflare",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.95,
+      "mention_context": "主持人看好 AI 代理工具的內容存取需求為 Cloudflare 帶來收費機會，但也指出估值偏高。"
+    },
+    {
+      "name": "Palantir",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.95,
+      "mention_context": "主持人看好 Palantir 的企業及政府應用，同時表示既有估值使投資判斷更具挑戰。"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "AI 研究效率與超額報酬",
+      "summary": "主持人認為 AI 可加快資訊整理、程式開發與回測，但投資績效仍受市場環境、策略容量與競爭者採用程度影響。他以同樣工具在台、美股研究中的不同體感，說明節省工時與取得超額報酬需要分開衡量。"
+    },
+    {
+      "topic": "生成影片的商業成本與儲存",
+      "summary": "主持人認為生成影片仍可能帶動儲存用量。他以反覆生成、後製及授權需求說明商用影片的完整成本，並將短影音創作者與大型製作的採用條件分開討論。"
+    },
+    {
+      "topic": "Terafab 的垂直整合與量產門檻",
+      "summary": "主持人將 Terafab 解讀為從設計、晶圓製造到封裝的垂直整合，推測成本控制是重要動機。他認為建置初期仍需要無塵室、水電氣與製程設備，穩定良率與產能爬升則需另行驗證。"
+    },
+    {
+      "topic": "區間行情與光通訊輪動",
+      "summary": "主持人認為錄製時亞股相對強於美股，並將油價、地緣風險和大盤走勢視為區間行情能否改變的線索。他描述自己將部分資金轉向相對強勢的光通訊及 CPO。"
+    },
+    {
+      "topic": "AI 代理收費與交易流動性",
+      "summary": "問答討論 AI 代理工具帶來的內容存取與企業軟體收費，以及由席次轉向成果計費的不確定性。另有問答指出，處置期間的流動性變化會放大價格波動，也會影響執行結果。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人認為，研究時間縮短和程式開發加快較容易觀察，投資績效則難以排除市場強弱與競爭者普遍採用工具的影響。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為，中東消息帶動的市場反彈仍有待大盤走勢確認，錄製時他對美股趨勢轉強持保留態度。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為若 Terafab 開始大規模建廠，廠務及設備供應商可能先見需求，計畫出資方則要承擔前期支出與回收時程的不確定性。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜驗證生成影片能否支撐儲存成長，可追蹤實際留存的影片量、保存期限與付費產出，並將反覆生成與後製納入成本評估。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜追蹤 Terafab 時，可分開查核廠務採購、設備進駐、製程驗證、良率與出貨。前期建置支出與可用產能各有不同的驗證時點。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜判斷 AI 代理商機能否支撐估值，可查核付費用量、合約計價和毛利。流量增加後能否形成經常性收入，仍取決於實際收費及成本。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-21T06:16:08Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
