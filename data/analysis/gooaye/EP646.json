@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 646,
+    "date": "2026-03-21",
+    "title": "2026-03-21-股癌-EP646-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6a5bbe17fd89780001f8fe55",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "主持人從投資人交流切入，討論資料中心電網建置速度、就地發電及晶片熱負載提高後的散熱需求。他觀察錄製時台、美股的光通訊、互連與共同封裝光學（CPO）維持強勢，同時用美光財報後的股價反應說明市場預期可能高於亮眼的財務數字。記憶體部分，他轉述 NAND 報價漲幅可能超過 DRAM 的看法，並提醒區分需求拉動、原料成本轉嫁與囤貨。宏觀部分，他以油價走勢和趨勢策略資金減碼觀察美股波動。"
+  },
+  "entities": [
+    {
+      "name": "Bloom Energy",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.92,
+      "mention_context": "主持人以投資人對 Bloom Energy 及其台灣供應鏈的討論引入資料中心就地發電，並回顧交流中對產品條件與數字估算的交叉核對。"
+    },
+    {
+      "name": "美光（Micron Technology）",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.97,
+      "mention_context": "主持人形容節目所談的毛利數字仍高，但低於部分投資圈預期，並以財報後股價偏弱說明基本面改善與市場預期可能不同步。"
+    },
+    {
+      "name": "臻鼎-KY",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.92,
+      "mention_context": "主持人於問答將臻鼎的光通訊相關業務較多連結到可插拔模組，並提到玻璃基板或載板可能提供切入 CPO 的機會。",
+      "ticker": "4958",
+      "market": "TW"
+    },
+    {
+      "name": "訊芯-KY",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.94,
+      "mention_context": "主持人將訊芯-KY 列為鴻海集團中與 CPO 封裝題材較直接相關的觀察對象。",
+      "ticker": "6451",
+      "market": "TW"
+    },
+    {
+      "name": "光通訊與共同封裝光學",
+      "entity_type": "industry",
+      "stance": "positive",
+      "confidence": 0.98,
+      "mention_context": "主持人觀察到資金偏向光互連和網路，表示自己較關注 CPO 與光設備。他認為預期持續上修可支撐高估值，單次展望低於預期也可能帶來較大波動。"
+    },
+    {
+      "name": "資料中心電力與散熱",
+      "entity_type": "industry",
+      "stance": "positive",
+      "confidence": 0.95,
+      "mention_context": "主持人將電網建置速度與晶片熱設計功耗上升列為重點，並討論就地發電、冷媒及浸沒式冷卻的條件。"
+    },
+    {
+      "name": "NAND 與 DRAM",
+      "entity_type": "industry",
+      "stance": "mixed",
+      "confidence": 0.97,
+      "mention_context": "主持人看好當年記憶體基本面，並轉述 NAND 漲幅可能超過 DRAM 的產業看法。他認為股價可能提前反映需求，價格循環反轉也會改變高庫存廠商的獲利。"
+    },
+    {
+      "name": "高階 MLCC 與 TLVR 電感",
+      "entity_type": "industry",
+      "stance": "positive",
+      "confidence": 0.93,
+      "mention_context": "主持人將高階積層陶瓷電容與 TLVR 電感列為可能出現供需缺口的例子，並與部分由銀價上漲所帶動的報價調整分開討論。"
+    },
+    {
+      "name": "原油",
+      "entity_type": "commodity",
+      "stance": "neutral",
+      "confidence": 0.97,
+      "mention_context": "主持人以油價是否停止突破並轉為橫盤，觀察與伊朗相關的地緣風險是否可能降溫。"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "資料中心供電與散熱方案",
+      "summary": "主持人把電網接入與建置速度視為資料中心供電的重要限制。他談到就地發電，以及小型模組化反應爐的占地與審查。在散熱方面，則認為晶片功耗增加可能使冷媒或浸沒式方案重新被評估。"
+    },
+    {
+      "topic": "光互連輪動、估值與封裝曝險",
+      "summary": "主持人觀察資金從部分既有 AI 硬體轉向互連、網路及 CPO，並以持續上修的預期解釋相對高的估值。問答區分可插拔模組、相關載板與較直接的 CPO 封裝，指出公司的實際業務曝險有別。"
+    },
+    {
+      "topic": "記憶體報價與庫存循環",
+      "summary": "主持人指出美光公布亮眼數字後未出現強勁上漲，並以此討論預期門檻。他轉述 NAND 報價漲幅可能超過 DRAM 的觀點，也以缺料時期的備貨經驗說明庫存可能先支撐出貨，後續仍會受需求反轉影響。"
+    },
+    {
+      "topic": "需求拉動與成本轉嫁",
+      "summary": "主持人區分終端需求增加與原料變貴兩種調價原因，舉出部分被動元件受銀價影響，並把高階 MLCC 及 TLVR 電感列為較接近需求帶動的觀察項目。"
+    },
+    {
+      "topic": "地緣風險、油價與趨勢資金",
+      "summary": "主持人以油價走勢觀察中東局勢帶來的不確定性，並認為美股破低時，趨勢策略資金減碼可能放大賣壓。他也比較趨勢延續與震盪反覆時的策略表現。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人認為資料中心供電受電網建置速度影響，並指出散熱方案可能隨晶片熱負載增加而重新評估。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為美光的股價反應反映部分市場參與者原先期待更高的毛利率，並推測記憶體股若轉為整理，部分資金可能轉向其他報價題材。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人將油價轉為橫盤視為一項觀察線索，並指出趨勢策略的減碼可能加劇下跌，當時的部位水位仍需考慮地緣風險。",
+      "time_sensitivity": "days",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜檢驗報價上漲能否改善獲利，可同步追蹤出貨量、交期、合約價格及原料成本，確認漲幅有多少能留在毛利。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜評估記憶體模組廠備貨策略，可對照採購批次成本、庫存週轉及終端訂單，辨識補庫存與消化庫存時的獲利差異。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜辨識公司從光通訊取得的成長，可分開核對可插拔模組、封裝設備、載板與 CPO 封裝的出貨及收入占比。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-22T06:35:51Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
