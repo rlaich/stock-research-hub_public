@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "analysis_count": 79,
+  "analysis_count": 80,
   "episodes": [
     {
       "episode": 724,
@@ -791,6 +791,16 @@
       "source_scope": "full_transcript",
       "review_status": "unreviewed",
       "generated_at": "2026-12-22T06:35:51Z"
+    },
+    {
+      "episode": 232,
+      "date": "2022-04-02",
+      "title": "2022-04-02-股癌-EP232-逐字稿",
+      "path": "data/analysis/gooaye/EP232.json",
+      "relevance": "high",
+      "source_scope": "full_transcript",
+      "review_status": "unreviewed",
+      "generated_at": "2026-12-23T06:51:56Z"
     }
   ]
 }

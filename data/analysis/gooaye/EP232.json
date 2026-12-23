@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 232,
+    "date": "2022-04-02",
+    "title": "2022-04-02-股癌-EP232-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6aefc4dbfd89780001124944",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "這是 2022 年 4 月的市場回顧。主持人討論中國手機出貨放緩、從 4G 轉向 5G 對平均售價的影響，以及高速運算能否抵銷台積電的手機需求壓力。他區分車用、商用電腦和消費性電腦的需求，並認為顯示卡零售價格回落對板卡廠毛利的影響可能較直接。總經部分，他把油價持續上行視為較急迫的風險，對殖利率曲線倒掛則強調時間落差。問答另談及借款投資、期貨保證金與資金承受度。"
+  },
+  "entities": [
+    {
+      "name": "Apple",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.95,
+      "mention_context": "主持人以中國市場的手機出貨放緩與 Apple 股價反彈為例，說明出貨數字和市場定價可能不同步。"
+    },
+    {
+      "name": "高通",
+      "entity_type": "company",
+      "stance": "negative",
+      "confidence": 0.94,
+      "mention_context": "主持人表示當時已賣出高通，原因是公司前景已偏離他的原先假設。他將賣出後的股價下跌視為時間上的巧合。"
+    },
+    {
+      "name": "聯發科",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.93,
+      "mention_context": "主持人認為聯發科具備與高通競爭的機會，並以兩家公司的回檔討論市場情緒如何影響評價。"
+    },
+    {
+      "name": "台積電",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.96,
+      "mention_context": "主持人轉述管理層對手機與高速運算需求的看法，認為資料中心需求可能抵銷部分手機業務壓力，仍待正式公司資料確認。"
+    },
+    {
+      "name": "NVIDIA",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.97,
+      "mention_context": "主持人看好其 GPU 地位與 Grace CPU 帶來的延伸機會，並認為當時顯示卡終端價格下降對板卡廠的衝擊可能較直接。"
+    },
+    {
+      "name": "AMD",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.93,
+      "mention_context": "主持人看好 CPU、GPU 與資料中心布局，並認為仍需用實際營運驗證券商所提的高基期與半導體循環風險。"
+    },
+    {
+      "name": "Intel",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.95,
+      "mention_context": "主持人指出 Intel 當時在 x86 伺服器已有地位，但對新顯示卡能否取得市場份額及公司轉型進度抱持觀察態度。"
+    },
+    {
+      "name": "Tesla",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.95,
+      "mention_context": "主持人對當時的交付成長前景偏樂觀，同時提到台灣單月交車數會受出貨批次影響。"
+    },
+    {
+      "name": "HP",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.91,
+      "mention_context": "主持人以 HP 財報說明商用電腦需求相對有韌性，消費性電腦及其供應鏈較易受到需求放緩影響。"
+    },
+    {
+      "name": "原油",
+      "entity_type": "commodity",
+      "stance": "neutral",
+      "confidence": 0.98,
+      "mention_context": "主持人將油價是否在高檔持續上升列為當時較急迫的總經觀察，並區分油價維持高檔與繼續攀升的情境。"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "分析師目標價與市場情緒",
+      "summary": "主持人認為券商目標價常隨行情上修或下調，並以 Apple、高通及聯發科的案例說明，短期價格變化與原先的基本面假設需要分開檢視。"
+    },
+    {
+      "topic": "手機出貨、5G 產品組合與高速運算",
+      "summary": "主持人提到中國市況放緩可能壓低手機出貨，5G 手機和晶片的平均售價則可能提供部分支撐。他轉述台積電對高速運算需求的看法，並討論 NVIDIA、AMD 和 Intel 在資料中心的業務差異。"
+    },
+    {
+      "topic": "車用、商用電腦與消費電子",
+      "summary": "主持人認為車用供應鏈當時仍受缺料影響，供應改善有助交付。他也區分商用與消費性電腦需求，並指出顯示卡零售溢價收斂較可能直接影響板卡廠毛利。"
+    },
+    {
+      "topic": "油價與殖利率曲線",
+      "summary": "主持人把油價在高檔繼續上升視為當時優先觀察的風險。他認為即使殖利率曲線倒掛與後續修正常被一併討論，兩者之間的時間可能相差很久。"
+    },
+    {
+      "topic": "部位結構與槓桿風險",
+      "summary": "問答討論長期指數配置、借款投資及期貨保證金。主持人把現金流和熊市承受度納入討論，也提到槓桿放大後需要面對追繳與強制平倉的風險。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人認為，手機出貨下降的影響須與 5G 產品組合及晶片單價一起看，並把資料中心列為當時晶圓代工的重要成長來源。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人把 PC 市場分為商用與消費性需求，並認為顯示卡通路價格回落對板卡廠與晶片設計公司的傳導幅度可能不同。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為殖利率曲線倒掛無法提供精確的股市修正時點，並將油價加速上行列為當時更直接的變數。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜評估手機疲弱能否由高速運算抵銷，可按終端別比對晶圓投片量、產品組合與收入，再核對公司正式展望是否出現修正。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜若顯示卡零售價下降，可分開檢視晶片出貨價格、板卡毛利與通路庫存，以辨識價格壓力落在哪一段供應鏈。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜借款或期貨曝險的壓力評估可納入收入中斷、還款義務、跳空及成交滑價。觸價條件與實際成交結果之間仍有差異。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-23T06:51:56Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
