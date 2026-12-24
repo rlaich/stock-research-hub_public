@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 725,
+    "date": "2026-12-23",
+    "title": "2026-12-23-股癌-EP725-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6b2b9712fd89780001b36b33",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "主持人討論針對 Claude 的退訂聲量是否會轉化為 Anthropic 的收入壓力，並以自身更換模型的經驗分析使用者留存、算力成本與垂直整合。他觀察到台股資安題材延伸至網通設備及晶片，美股資安和軟體也相對活躍，但認為盤整時的資金集中可能放大個股波動。節目提出企業資安支出可能由系統整合商傳到設備與晶片供應商，這仍是待訂單與財報驗證的假設。"
+  },
+  "entities": [
+    {
+      "name": "Anthropic",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.98,
+      "mention_context": "主持人表示自己停止訂閱 Claude 但仍保有部位。他對算力成本、持續投入及使用者轉換風險持保留態度，將退訂聲量會否影響收入視為待觀察問題。"
+    },
+    {
+      "name": "OpenAI",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.91,
+      "mention_context": "主持人將 OpenAI 視為可能在前沿模型市場追近 Anthropic 的業者之一，認為競爭者逐步分散需求有助減少市場對單一公司的依賴。"
+    },
+    {
+      "name": "Google（Gemini）",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.95,
+      "mention_context": "主持人肯定 Gemini 以使用者資料與偏好遷移為切入點，並以此說明模型轉換成本可能下降。"
+    },
+    {
+      "name": "xAI（Grok）",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.96,
+      "mention_context": "主持人以自己使用 Grok 的經驗，說明專業問答、助理分工與研究追蹤的付費價值。他也表示個人偏好仍需和其他使用者的實際付費意願對照。"
+    },
+    {
+      "name": "Hugging Face",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.88,
+      "mention_context": "主持人在開放模型及產業集中度的討論中，以 Hugging Face 作為開放生態系的代表。"
+    },
+    {
+      "name": "Marvell",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.92,
+      "mention_context": "主持人將 Marvell 列為美國企業網通晶片的觀察對象，並指出晶片需求需看設備供應商的實際補庫存情況。"
+    },
+    {
+      "name": "瑞昱（Realtek）",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.95,
+      "mention_context": "主持人指出台股資金迅速把資安設備更新題材延伸到瑞昱等網通晶片廠，對該反應能否轉成新增訂單仍持觀察態度。"
+    },
+    {
+      "name": "達發",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.93,
+      "mention_context": "主持人以達發的 50G PON 產品為例，說明市場如何把網通產品規格連結到資安升級題材。"
+    },
+    {
+      "name": "衛星通訊",
+      "entity_type": "industry",
+      "stance": "mixed",
+      "confidence": 0.95,
+      "mention_context": "主持人看好衛星題材的中長期機會，但質疑市場流傳的短期部署時程，理由是載荷能力可能限制進度。"
+    },
+    {
+      "name": "資安與企業網通",
+      "entity_type": "industry",
+      "stance": "mixed",
+      "confidence": 0.97,
+      "mention_context": "主持人看好企業檢視與更新設備所帶來的長期需求，也提醒主流題材在盤整時可能吸引短線資金，成交量未必能承接集中賣壓。"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "模型訂閱競爭與算力成本",
+      "summary": "主持人用 Claude 退訂聲量和自身轉換經驗，討論前沿模型商的留存壓力。他認為外部算力定價會影響毛利，維持模型領先也需要持續投入。"
+    },
+    {
+      "topic": "模型可攜性與垂直整合",
+      "summary": "節目以使用者偏好和資料可移轉為例，討論模型轉換摩擦下降後的競爭。主持人認為，能掌握部分算力、深耕特定領域並累積資料與工作流程的業者，較可能建立持續的差異。"
+    },
+    {
+      "topic": "資安支出的供應鏈傳導",
+      "summary": "主持人推測企業會先找資訊服務或系統整合商評估，接著採購企業網通或用戶端設備。晶片訂單能否跟進取決於設備廠庫存與實際採購。他也區分一般網通設備更新與符合後量子密碼規格的採購。"
+    },
+    {
+      "topic": "盤整時的題材集中與流動性",
+      "summary": "主持人觀察到台股資金集中於衛星與資安，美股資安及軟體也較強，但這些題材的規模可能不足以帶動整體指數。他提醒留意成交深度與短期資金撤出。"
+    },
+    {
+      "topic": "AI 助理的實際付費價值",
+      "summary": "主持人用熟悉領域的問題比較模型能力，並把研究追蹤與任務分工作為付費功能案例。他提醒重度使用者的支出意願可能高於一般客戶。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人認為，Claude 的社群退訂聲量究竟會影響多少收入，仍需要用實際數字判斷。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人觀察到資安交易題材已從軟體延伸到部分網通設備與晶片，並指出股價可能早於營收反應。",
+      "time_sensitivity": "weeks",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人建議以相近的產業指數作績效比較，並用費城半導體指數與台灣電子類指數作為節目中的例子。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜可分別追蹤模型商的付費留存、企業合約用量和算力成本。社群流量及個人轉換經驗可作為觀察起點。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜驗證資安支出是否傳到晶片端，可依序比對專案得標、設備出貨、通路庫存與晶片補貨，並核對客戶採購規格。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜評估模型可攜性對競爭的影響，可追蹤使用者遷移後的留存，以及企業在專業工作流程、資料整合和驗證上需重新投入多少成本。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-24T06:20:47Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
