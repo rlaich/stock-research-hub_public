@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 726,
+    "date": "2026-12-26",
+    "title": "2026-12-26-股癌-EP726-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6b2fcdeafd89780001c11cb1",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "主持人以節目所述的美國出口管制消息為起點，討論如果限制擴及中國既有浸潤式 DUV 設備的維護與耗材，可能如何影響設備廠、晶圓產能和上游材料供應。他認為成熟製程轉單的幅度仍取決於實際管制範圍，也討論中國推進設備替代或採取材料反制的可能性。機器人方面，他將 Optimus 小批量生產的市場傳聞與股價已反映的放量預期分開看待。問答另談及如何解讀 ETF 買盤、法人流向及個股期貨價差。"
+  },
+  "entities": [
+    {
+      "name": "ASML",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.96,
+      "mention_context": "主持人以 ASML 的浸潤式 DUV 設備說明，若相關售後服務及耗材受限，影響可能延伸至既有設備運轉。"
+    },
+    {
+      "name": "東京威力科創（TEL）",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.93,
+      "mention_context": "主持人提到其中國營收曝險，並觀察節目錄製前股價反應有限。他提出先前跌幅可能已反映部分政策風險。"
+    },
+    {
+      "name": "中芯國際",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.92,
+      "mention_context": "主持人以中芯國際為例，說明既有浸潤式 DUV 設備在中國晶圓製造中的角色，以及維護限制可能對產能造成的壓力。"
+    },
+    {
+      "name": "達發",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.86,
+      "mention_context": "主持人用先前討論的光通訊晶片供應機會，說明台灣供應商可能因產品規格與供應條件取得個別轉單。"
+    },
+    {
+      "name": "磷化銦與稀土",
+      "entity_type": "commodity",
+      "stance": "mixed",
+      "confidence": 0.92,
+      "mention_context": "主持人將磷化銦相關光通材料及稀土列為可能受到貿易反制影響的供應環節，並指出替代產能需要時間。"
+    },
+    {
+      "name": "Tesla（Optimus）",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.96,
+      "mention_context": "主持人轉述 Optimus 可能從數千台規模展開生產的市場消息，並提醒放量時間與數量仍待公司確認。"
+    },
+    {
+      "name": "Figure AI",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.88,
+      "mention_context": "主持人將 Figure AI 的消息與 Optimus 的市場傳聞一併列為近期機器人類股受到關注的背景。"
+    },
+    {
+      "name": "人形機器人與諧波減速器",
+      "entity_type": "industry",
+      "stance": "mixed",
+      "confidence": 0.96,
+      "mention_context": "主持人指出機器人題材擴及減速器，並認為零件價格下滑與中國供應商競爭會影響獲利。"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "出口管制與既有設備",
+      "summary": "主持人將政策情境由限制新增先進設備延伸至既有浸潤式 DUV 的維護及耗材。他區分浸潤式與乾式設備，認為成熟製程轉單幅度取決於政策範圍及執行方式。"
+    },
+    {
+      "topic": "上游材料與供應替代",
+      "summary": "主持人認為政策衝突可能影響稀土、磷化銦光通材料或 PCB，也可能加快中國設備及服務的本地替代。他指出短期替代能力有限，實際結果仍受政策執行與談判影響。"
+    },
+    {
+      "topic": "人形機器人量產與毛利",
+      "summary": "主持人以 Optimus 小批量生產的市場傳聞解釋機器人與減速器類股反應，並把實際出貨、零件降價和中國供應商競爭列為後續變數。"
+    },
+    {
+      "topic": "籌碼流向與期現貨價差",
+      "summary": "主持人認為，ETF 調整、避險或部位了結都可能影響法人流向及個股期貨價差，單憑盤後籌碼難以辨識交易動機。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人認為，若限制集中在浸潤式 DUV 的售後供應，對一般成熟製程的轉單效益可能有限。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為，數千台的初期量產對產業可以是進展，股價若已反映遠高於此的出貨預期，仍可能在公司更新展望後波動。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人指出 ETF 買賣和法人流向可能來自避險或承接，觀察到的買超未必代表方向性看多。",
+      "time_sensitivity": "days",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜可用正式規範、起算時間及各地執行情況驗證管制假設，再對照設備廠在中國的服務收入、晶圓廠稼動率及材料交期。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜人形機器人的題材可分別以公司確認的量產節點、實際出貨與關鍵零件單價檢驗。零件降價會影響出貨成長對供應商收入的貢獻。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-27T06:57:49Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
