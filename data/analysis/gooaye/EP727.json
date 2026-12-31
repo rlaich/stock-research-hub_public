@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "episode": {
+    "number": 727,
+    "date": "2026-12-30",
+    "title": "2026-12-30-股癌-EP727-逐字稿"
+  },
+  "source": {
+    "platform": "vocus",
+    "url": "https://vocus.cc/article/6b34e062fd897800015be091",
+    "content_stored": false
+  },
+  "analysis": {
+    "relevance": "high",
+    "summary": "主持人暫將 AI 類股回檔解讀為市場下修 2028 年的成長預期，並把大盤是否再破底、供應商訂單與後續財報列為驗證條件。他以載板設備、散熱、被動元件及 SSD 說明，各環節的價格、出貨量與估值可以朝不同方向變動。談到 EDA，他區分對中出口管制可能影響的收入、AI 輔助設計的實際能力，以及代理工具對授權模式的影響。問答另討論 RFID 的應用、板卡廠庫存的組成，以及槓桿與流動性風險。"
+  },
+  "entities": [
+    {
+      "name": "Broadcom",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.92,
+      "mention_context": "主持人以博通股價回穩作為盤面改善的個別例子，並將大盤是否再破底列為調整整體看法的條件。"
+    },
+    {
+      "name": "Cadence",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.96,
+      "mention_context": "主持人認為 Cadence 股價下挫可能同時反映政策曝險與 AI 替代疑慮，其中對中國收入的影響可能較直接。"
+    },
+    {
+      "name": "Synopsys",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.97,
+      "mention_context": "主持人以未完成訂單與公司展望作為檢驗需求的依據，並指出 EDA 工具和晶圓製程認證的連結有助維持客戶採用。"
+    },
+    {
+      "name": "OpenAI",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.93,
+      "mention_context": "主持人提到模型依文字規格產出 GPU 核心設計的消息，並把這類展示與經製程驗證、能送交生產的設計分開評估。"
+    },
+    {
+      "name": "Anthropic",
+      "entity_type": "company",
+      "stance": "neutral",
+      "confidence": 0.92,
+      "mention_context": "主持人提到 Anthropic 對模型模擬能力的說法，將其視為市場擔憂 EDA 受到衝擊的背景。"
+    },
+    {
+      "name": "載板設備與散熱",
+      "entity_type": "industry",
+      "stance": "positive",
+      "confidence": 0.96,
+      "mention_context": "主持人表示近期看過的部分載板設備法說未提及砍單，並提到個別業者已取得訂金。他認為散熱廠評價下修後，仍需對照後續成長與實際出貨。"
+    },
+    {
+      "name": "Impinj",
+      "entity_type": "company",
+      "stance": "positive",
+      "confidence": 0.92,
+      "mention_context": "主持人以 Impinj 回顧 RFID 在零售結帳及庫存盤點的應用，並把半導體設備追蹤視為待觀察的延伸用途。"
+    },
+    {
+      "name": "宏碁",
+      "entity_type": "company",
+      "stance": "mixed",
+      "confidence": 0.91,
+      "mention_context": "主持人以偏重 PC 的宏碁作為庫存案例，認為判讀庫存金額時需要區分產品組合、零件價格與出貨能力。"
+    }
+  ],
+  "topics": [
+    {
+      "topic": "AI 成長預期與供應鏈訂單",
+      "summary": "主持人將 2028 年成長率下修視為目前的工作假設。他提到部分設備商訂單尚未見明顯縮減，並認為應分別檢視新增用量、產品價格及估值。若大盤再破底，主持人表示會重估這個假設。"
+    },
+    {
+      "topic": "EDA 流程與授權變化",
+      "summary": "主持人將製程認證、投片成本與正式驗證視為導入門檻。他推測 AI 代理可能提高模擬用量，但以工程師席次計價的授權模式可能承壓，因此用量計價值得追蹤。"
+    },
+    {
+      "topic": "AI 代理與機器人題材的時差",
+      "summary": "主持人以自身工作流程說明 AI 代理可分擔研究助理的工作，同時指出個人經驗受到職務性質影響。他認為市場可能在代理工具普及或機器人放量前就反映長期展望。"
+    },
+    {
+      "topic": "RFID 應用與板卡存貨",
+      "summary": "主持人認為 RFID 已有零售及盤點用途，半導體設備追蹤仍需驗證規模。板卡部分，他認為消費級顯卡的地端用途已有一段時間，存貨的組成及最終能否出貨是較具辨識度的線索。"
+    },
+    {
+      "topic": "槓桿與資金流動性",
+      "summary": "主持人以聽眾經驗及自身持倉管理為例，討論槓桿放大後可能被迫賣出，以及帳面好轉與維持流動性之間的差異。"
+    }
+  ],
+  "market_observations": [
+    {
+      "observation": "主持人觀察到載板設備法說未提及砍單，部分被動元件仍調價，SSD 價格則偏弱。他認為供應鏈各環節應分開追蹤。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人認為，對中管制消息可能比 AI 工具展示更直接影響 EDA 業者收入。供應商展望、在手訂單及客戶行為可提供驗證。",
+      "time_sensitivity": "months",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "主持人指出，AI 代理可加快工作流程，但投入與成效因使用情境而異。他以自身研究工作說明效率改善的可能性。",
+      "time_sensitivity": "structural",
+      "evidence_type": "source_statement"
+    },
+    {
+      "observation": "分析推論｜可按出貨量、平均單價、取消訂單與預收款檢驗 AI 供應鏈，辨識估值調整是否伴隨實際需求轉弱。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜判斷 AI 對 EDA 獲利的影響，可同時追蹤席次續約、模擬用量、認證流程採用及區域收入。運算量變化與授權收入的關係取決於計價方式。",
+      "time_sensitivity": "structural",
+      "evidence_type": "derived_interpretation"
+    },
+    {
+      "observation": "分析推論｜判讀板卡廠存貨增加，可對照產品組合、零件採購價格、出貨與營運現金流，辨識金額上升的主要原因。",
+      "time_sensitivity": "months",
+      "evidence_type": "derived_interpretation"
+    }
+  ],
+  "analysis_meta": {
+    "generated_at": "2026-12-31T06:37:59Z",
+    "generator": "OpenAI ChatGPT Work · Vocus API direct HTTPS · repository extractor",
+    "source_scope": "full_transcript",
+    "review_status": "unreviewed"
+  }
+}
